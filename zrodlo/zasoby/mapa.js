@@ -1,8 +1,8 @@
 // Mapa miejsc. Dane (MAPA) i podkład (BM) dokleja zbuduj.py na początku pliku.
 (function(){
 const MIEJSCA=MAPA.miejsca, REGIONY=MAPA.regiony;
-const CN=[["Polska",18.4,52.75],["Niemcy",10.6,51.1],["Czechy",15.3,49.8],["Francja",5.6,48.6]];
-const ORIENTACJA=[["Warszawa",52.230,21.011],["Łódź",51.759,19.456],["Wrocław",51.108,17.039],["Poznań",52.406,16.925],["Kraków",50.062,19.937],["Berlin",52.520,13.405],["Lipsk",51.340,12.375]];
+const CN=[["Polska",18.4,52.75],["Niemcy",10.6,51.1],["Czechy",15.3,49.8],["Francja",5.6,48.6],["Litwa",24.0,55.2],["Białoruś",25.3,53.2]];
+const ORIENTACJA=[["Wilno",54.687,25.280],["Warszawa",52.230,21.011],["Łódź",51.759,19.456],["Wrocław",51.108,17.039],["Poznań",52.406,16.925],["Kraków",50.062,19.937],["Berlin",52.520,13.405],["Lipsk",51.340,12.375]];
 const GORD=["1","2","3","4","5","6","7","8","9","10","11","12","r"];
 const nazwa=r=>r==="all"?{n:MAPA.okolica,k:MAPA.okolica}:REGIONY[r];
 const gen_=g=>g==="r"?"Rodzeństwo":"Pokolenie "+g;
