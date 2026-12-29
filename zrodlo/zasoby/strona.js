@@ -9,7 +9,10 @@
 
   // Tytuł w nagłówku: dopasuj szerokość do linii z nazwiskami pod spodem (nie mniej niż 17 px)
   var bt=document.querySelector('.brand .bt'),bs=document.querySelector('.brand small');
-  function fit(){if(!bt||!bs)return;bt.style.fontSize='20px';var w=bt.getBoundingClientRect().width,t=bs.getBoundingClientRect().width;if(w>0&&t>0)bt.style.fontSize=Math.max(17,20*t/w).toFixed(2)+'px';}
+  function fit(){if(!bt||!bs)return;bs.style.fontSize='';
+    // na telefonie: zmniejsz linię z nazwiskami, żeby mieściła się na ekranie
+    var r=bs.getBoundingClientRect(),miejsce=document.documentElement.clientWidth-16-r.left;if(r.width>miejsce)bs.style.fontSize=(parseFloat(getComputedStyle(bs).fontSize)*miejsce/r.width*0.99).toFixed(2)+'px';
+    bt.style.fontSize='20px';var w=bt.getBoundingClientRect().width,t=bs.getBoundingClientRect().width;if(w>0&&t>0)bt.style.fontSize=Math.max(17,20*t/w).toFixed(2)+'px';}
   fit();window.addEventListener('resize',fit);window.addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
 
   // Powiększanie zdjęć i skanów
