@@ -414,7 +414,7 @@
    "on": {
     "imie": "Michał",
     "nazwisko": "Jaczun",
-    "ur": "ok. 1825",
+    "ur": "1827",
     "ojciec": "Antoni Jaczun",
     "matka": "Rozalia z d. Jackiewicz",
     "rodzice": "antoni-i-rozalia",
@@ -428,7 +428,8 @@
       "Niemenczyn (1859)"
      ]
     ],
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (34 lata)."
+    "uwaga": "Rok i miejsce urodzenia według Geneteki (akt nr 142/1827). Z wieku w akcie ślubu (34 lata) wychodziłby rok ok. 1825.",
+    "ur_miejsce": "Pilekolnie"
    },
    "ona": {
     "imie": "Rozalia",
@@ -630,17 +631,41 @@
    "pokolenie": 4,
    "on": {
     "imie": "Antoni",
-    "nazwisko": "Jaczun"
+    "nazwisko": "Jaczun",
+    "ojciec": "Antoni Jaczun",
+    "matka": "Marianna z d. Piatowicz",
+    "rodzice": "antoni-i-marianna",
+    "fakty": [
+     [
+      "Ślub",
+      "1827, Niemenczyn"
+     ],
+     [
+      "Miejsce urodzenia dzieci",
+      "Pilakolnie / Pilekolnie (1821–1827)"
+     ]
+    ]
    },
    "ona": {
     "imie": "Rozalia",
     "nazwisko": "Jackiewicz",
     "fakty": [
      [
+      "Ślub",
+      "1827, Niemenczyn"
+     ],
+     [
+      "Miejsce urodzenia dzieci",
+      "Pilakolnie / Pilekolnie (1821–1827)"
+     ],
+     [
       "Nazwisko po mężu",
       "Jaczun"
      ]
-    ]
+    ],
+    "ojciec": "Mateusz Jackiewicz",
+    "matka": "Marianna z d. Ławińska",
+    "rodzice": "mateusz-i-marianna"
    },
    "dzieci": [
     {
@@ -649,6 +674,54 @@
     }
    ],
    "tresc": [
+    {
+     "tytul": "Ślub",
+     "lata": "1827",
+     "historie": [
+      {
+       "tytul": "Wpis o ślubie w Genetece",
+       "elementy": [
+        {
+         "akapit": "Antoni i Rozalia pobrali się w parafii Niemenczyn w 1827 roku. Rodzicami Antoniego byli Antoni i Marianna z d. Piatowicz, a rodzicami Rozalii Mateusz i Marianna z d. Ławińska. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 37/1827",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Dzieci w aktach",
+     "lata": "1821–1867",
+     "historie": [
+      {
+       "tytul": "Wpisy w Genetece",
+       "elementy": [
+        {
+         "akapit": "Geneteka podaje trzy urodzenia dzieci Antoniego i Rozalii: Karoliny w 1821, Karoliny w 1822 i Michała w 1827 roku. Miejscowość zapisano jako Pilakolnie i Pilekolnie. Urodzenia z lat 1829–1859 nie są w Genetece zindeksowane dla tej parafii, a Justynę i Jana znamy tylko z ich ślubów."
+        },
+        {
+         "akapit": "Obie Karoliny urodziły się przed ślubem z 1827 roku, choć rodziców zapisano tak samo. Wyjaśnić to mogą dopiero skany. Karolina, córka Antoniego i Rozalii, wyszła w 1851 roku za Józefa Czajkowskiego. Nie wiadomo, która to z nich."
+        },
+        {
+         "akapit": "Jan, syn Antoniego i Rozalii, występuje w dwóch ślubach: w 1862 i w 1867 roku. Mógł to być jeden Jan, który ożenił się ponownie, albo dwóch braci. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenia Karolina 1821 i Karolina 1822 (bez numerów aktów), 142/1827; śluby 16/1851, 9/1859, 52/1859, 52/1862, 25/1867",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
     {
      "tytul": "W aktach",
      "lata": "1859",
@@ -669,6 +742,29 @@
        ]
       }
      ]
+    }
+   ],
+   "lista_dzieci": [
+    {
+     "imie": "Karolina",
+     "opis": "ur. 1821, Pilakolnie"
+    },
+    {
+     "imie": "Karolina",
+     "opis": "ur. 1822, Pilakolnie"
+    },
+    {
+     "imie": "Michał",
+     "strona": "michal-i-rozalia",
+     "opis": "ur. 1827, Pilekolnie (akt nr 142)"
+    },
+    {
+     "imie": "Justyna",
+     "opis": "ślub 1859 z Andrzejem Sinkiewiczem (akt nr 9)"
+    },
+    {
+     "imie": "Jan",
+     "opis": "śluby 1862 z Michaliną Gasperowicz (akt nr 52) i 1867 z Marianną Weryk (akt nr 25); być może dwaj synowie o tym imieniu"
     }
    ]
   },
@@ -1134,6 +1230,100 @@
          "przypis": {
           "etykieta": "Źródło:",
           "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 16/1857",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "antoni-i-marianna",
+   "pokolenie": 5,
+   "on": {
+    "imie": "Antoni",
+    "nazwisko": "Jaczun"
+   },
+   "ona": {
+    "imie": "Marianna",
+    "nazwisko": "Piatowicz",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Jaczun"
+     ]
+    ]
+   },
+   "dzieci": [
+    {
+     "imie": "Antoni",
+     "strona": "antoni-i-rozalia"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "W aktach",
+     "lata": "1827",
+     "historie": [
+      {
+       "tytul": "Ślub syna Antoniego",
+       "elementy": [
+        {
+         "akapit": "Antoni i Marianna są zapisani w Genetece jako rodzice Antoniego przy ślubie z 1827 roku. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 37/1827",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mateusz-i-marianna",
+   "pokolenie": 5,
+   "on": {
+    "imie": "Mateusz",
+    "nazwisko": "Jackiewicz"
+   },
+   "ona": {
+    "imie": "Marianna",
+    "nazwisko": "Ławińska",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Jackiewicz"
+     ]
+    ]
+   },
+   "dzieci": [
+    {
+     "imie": "Rozalia",
+     "strona": "antoni-i-rozalia"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "W aktach",
+     "lata": "1827",
+     "historie": [
+      {
+       "tytul": "Ślub córki Rozalii",
+       "elementy": [
+        {
+         "akapit": "Mateusz i Marianna są zapisani w Genetece jako rodzice Rozalii przy ślubie z 1827 roku. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 37/1827",
           "url": "https://geneteka.genealodzy.pl/"
          }
         }
