@@ -1,31 +1,210 @@
 {
-  "rodzina": "Drzewo genealogiczne Jaczun",
-  "podtytul": "Historia rodziny",
-  "strona_glowna": "jan-i-alina",
-  "kolejnosc": ["on", "ona"],
-  "linie": {"his": "linia Jana", "her": "linia Aliny"},
-  "pokolenia": {
-    "1": "Pokolenie 1",
-    "1.5": "Rodzeństwo Jana i Aliny",
-    "2": "Pokolenie 2",
-    "3": "Pokolenie 3",
-    "4": "Pokolenie 4",
-    "5": "Pokolenie 5",
-    "6": "Pokolenie 6",
-    "7": "Pokolenie 7",
-    "8": "Pokolenie 8",
-    "9": "Pokolenie 9",
-    "10": "Pokolenie 10",
-    "11": "Pokolenie 11",
-    "12": "Pokolenie 12"
-  },
-  "akty": {},
-  "pary": [
+ "rodzina": "Drzewo genealogiczne Jaczun",
+ "podtytul": "Jaczun • Stefanowicz • Miszkuniec",
+ "strona_glowna": "jan-i-alina",
+ "kolejnosc": [
+  "on",
+  "ona"
+ ],
+ "linie": {
+  "his": "linia Jana",
+  "her": "linia Aliny"
+ },
+ "pokolenia": {
+  "1": "Pokolenie 1",
+  "1.5": "Rodzeństwo Jana i Aliny",
+  "2": "Pokolenie 2",
+  "3": "Pokolenie 3",
+  "4": "Pokolenie 4",
+  "5": "Pokolenie 5",
+  "6": "Pokolenie 6",
+  "7": "Pokolenie 7",
+  "8": "Pokolenie 8",
+  "9": "Pokolenie 9",
+  "10": "Pokolenie 10",
+  "11": "Pokolenie 11",
+  "12": "Pokolenie 12"
+ },
+ "akty": {
+  "jan-1897": {
+   "jezyk": "rosyjski",
+   "oryginal": [
+    "[Фамилія окрещеннаго:] Ячуновъ. № 238. [Мужескаго пола:] 127. [Числа: рожденія] 15. [крещенія] 24.",
+    "Тысяча восемьсотъ девяносто седьмого года Августа 24 дня въ Неменчинскомъ римско-католическомъ приходскомъ костелѣ окрещенъ младенецъ по имени Іоаннъ Кс. Гиляріемъ Даниловичемъ Викаріемъ онаго костела съ совершеніемъ всѣхъ обрядовъ таинства.",
+    "Зап. сол. изъ кр. Неменчинской волости Юрія и Іоанны изъ Мишкюнцевъ Ячуновъ законныхъ супруговъ сынъ родившійся сего 1897 года Августа 15 дня того же прихода въ [въ] дер. Жуканцахъ.",
+    "Воспріемниками были Игнатій Ячунъ съ Казимірою Валентыновичевною дѣвицею.",
+    "[Późniejszy dopisek po polsku:] Jan Jaczun poślub. Alinę Stefanowiczównę w t. K. 1931. 6 X"
+   ],
+   "przeklad": [
+    "[Nazwisko ochrzczonego:] Jaczun. Nr 238. [Chłopcy:] 127. [Dzień urodzenia:] 15. [Dzień chrztu:] 24.",
+    "Tysiąc osiemset dziewięćdziesiątego siódmego roku, 24 dnia sierpnia, w niemenczyńskim rzymskokatolickim kościele parafialnym ochrzczone zostało niemowlę imieniem Jan przez ks. Hilarego Daniłowicza, wikariusza tegoż kościoła, z dopełnieniem wszystkich obrzędów sakramentu.",
+    "Żołnierza rezerwy z włościan gminy niemenczyńskiej Jerzego i Joanny z Miszkuńców Jaczunów, prawowitych małżonków, syn, urodzony tegoż 1897 roku, 15 dnia sierpnia, w tejże parafii, we wsi Żukańce.",
+    "Rodzicami chrzestnymi byli Ignacy Jaczun z Kazimierą Walentynowiczówną, panną.",
+    "[Późniejszy dopisek po polsku:] Jan Jaczun poślubił Alinę Stefanowiczównę w t[utejszym] k[ościele] 6 października 1931."
+   ],
+   "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu). Skrót „Зап. сол.” odczytano jako „запасного солдата” (żołnierza rezerwy), a „w t. K.” jako „w tutejszym kościele”. Nazwisko panieńskie matki w akcie: „изъ Мишкюнцевъ”, polska pisownia (Miszkuniec) do potwierdzenia."
+  }
+ },
+ "pary": [
+  {
+   "id": "jan-i-alina",
+   "pokolenie": 1,
+   "on": {
+    "imie": "Jan",
+    "nazwisko": "Jaczun",
+    "ur": "1897",
+    "ur_data": "27 sierpnia 1897",
+    "ur_miejsce": "Żukańce",
+    "ojciec": "Jerzy Jaczun",
+    "matka": "Joanna z d. Miszkuniec",
+    "rodzice": "jerzy-i-joanna",
+    "fakty": [
+     [
+      "Chrzest",
+      "5 września 1897, Niemenczyn"
+     ],
+     [
+      "Ślub",
+      "6 października 1931, Niemenczyn"
+     ]
+    ],
+    "uwaga": "W akcie chrztu daty starego stylu: urodzony 15 sierpnia, ochrzczony 24 sierpnia 1897."
+   },
+   "ona": {
+    "imie": "Alina",
+    "nazwisko": "Stefanowicz",
+    "fakty": [
+     [
+      "Ślub",
+      "6 października 1931, Niemenczyn"
+     ]
+    ],
+    "uwaga": "Nazwisko i data ślubu według dopisku przy akcie chrztu Jana."
+   },
+   "tresc": [
     {
-      "id": "jan-i-alina",
-      "pokolenie": 1,
-      "on": {"imie": "Jan", "nazwisko": "Jaczun"},
-      "ona": {"imie": "Alina", "nazwisko": ""}
+     "tytul": "Dzieciństwo",
+     "lata": "1897",
+     "historie": [
+      {
+       "tytul": "Akt chrztu Jana",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/jan-akt-chrztu-1897.jpg",
+          "podpis": "Akt chrztu Jana, w języku rosyjskim, z polskim dopiskiem o ślubie",
+          "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt chrztu nr 238/1897. ePaveldas",
+          "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-14/original/0027-6C379B2423AC404C780FE0A9120E047A.jpg",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Jan urodził się 27 sierpnia 1897 roku (15 sierpnia starego stylu) we wsi Żukańce w parafii Niemenczyn. Ochrzcił go 5 września (24 sierpnia starego stylu) w kościele w Niemenczynie wikariusz, ks. Hilary Daniłowicz. Ojciec Jana, Jerzy, był żołnierzem rezerwy z włościan gminy niemenczyńskiej. Rodzicami chrzestnymi zostali Ignacy Jaczun i Kazimiera Walentynowiczówna."
+        },
+        {
+         "akt": "jan-1897"
+        },
+        {
+         "galeria": [
+          {
+           "plik": "skany/jan-akt-chrztu-1897-strona.jpg",
+           "podpis": "Cała karta księgi chrztów, akty nr 236–240",
+           "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt chrztu nr 238/1897. ePaveldas",
+           "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-14/original/0027-6C379B2423AC404C780FE0A9120E047A.jpg"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Ślub",
+     "lata": "6 października 1931",
+     "historie": [
+      {
+       "tytul": "Dopisek o ślubie",
+       "elementy": [
+        {
+         "akapit": "Przy akcie chrztu Jana dopisano później po polsku, że 6 października 1931 roku poślubił Alinę Stefanowiczównę „w t. K.”, czyli najpewniej w tutejszym kościele, w Niemenczynie. Jan miał wtedy 34 lata."
+        },
+        {
+         "transkrypcja": {
+          "naglowek": "Dopisek na marginesie",
+          "linie": [
+           "Jan Jaczun",
+           "poślub. Alinę",
+           "Stefanowiczównę",
+           "w t. K. 1931. 6 X"
+          ]
+         }
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Parafia rzymskokatolicka Niemenczyn, akt chrztu nr 238/1897. ePaveldas",
+          "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-14/original/0027-6C379B2423AC404C780FE0A9120E047A.jpg"
+         }
+        }
+       ]
+      }
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "id": "jerzy-i-joanna",
+   "pokolenie": 2,
+   "on": {
+    "imie": "Jerzy",
+    "nazwisko": "Jaczun",
+    "fakty": [
+     [
+      "W akcie z 1897",
+      "Юрій Ячунъ, żołnierz rezerwy, z włościan gminy niemenczyńskiej"
+     ]
+    ]
+   },
+   "ona": {
+    "imie": "Joanna",
+    "nazwisko": "Miszkuniec",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Jaczun"
+     ]
+    ],
+    "uwaga": "Nazwisko panieńskie w akcie: „изъ Мишкюнцевъ”, polska pisownia do potwierdzenia."
+   },
+   "dzieci": [
+    {
+     "imie": "Jan",
+     "strona": "jan-i-alina"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "W aktach",
+     "lata": "1897",
+     "historie": [
+      {
+       "tytul": "Chrzest syna Jana",
+       "elementy": [
+        {
+         "akapit": "Jerzy i Joanna są zapisani jako rodzice Jana w jego akcie chrztu z 1897 roku. Jan urodził się we wsi Żukańce. Skan i pełny tekst aktu są na stronie Jana i Aliny."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Parafia rzymskokatolicka Niemenczyn, akt chrztu nr 238/1897. ePaveldas",
+          "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-14/original/0027-6C379B2423AC404C780FE0A9120E047A.jpg"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

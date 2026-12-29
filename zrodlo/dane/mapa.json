@@ -1,5 +1,25 @@
 {
-  "okolica": "Okolica",
-  "regiony": {},
-  "miejsca": []
+ "okolica": "Okolica Niemenczyna",
+ "regiony": {},
+ "miejsca": [
+  {
+   "id": "niemenczyn",
+   "n": "Niemenczyn",
+   "kod": "9G67RFX6+GF",
+   "ls": "l",
+   "s": "parafia rzymskokatolicka św. Michała Archanioła",
+   "e": [
+    [
+     "Jan Jaczun",
+     "jan-i-alina",
+     "chrzest 5 września 1897"
+    ],
+    [
+     "Jan Jaczun i Alina Stefanowicz",
+     "jan-i-alina",
+     "ślub 6 października 1931"
+    ]
+   ]
+  }
+ ]
 }
