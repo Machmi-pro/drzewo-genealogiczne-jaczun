@@ -1,0 +1,31 @@
+{
+  "rodzina": "Drzewo genealogiczne Jaczun",
+  "podtytul": "Historia rodziny",
+  "strona_glowna": "jan-i-alina",
+  "kolejnosc": ["on", "ona"],
+  "linie": {"his": "linia Jana", "her": "linia Aliny"},
+  "pokolenia": {
+    "1": "Pokolenie 1",
+    "1.5": "Rodzeństwo Jana i Aliny",
+    "2": "Pokolenie 2",
+    "3": "Pokolenie 3",
+    "4": "Pokolenie 4",
+    "5": "Pokolenie 5",
+    "6": "Pokolenie 6",
+    "7": "Pokolenie 7",
+    "8": "Pokolenie 8",
+    "9": "Pokolenie 9",
+    "10": "Pokolenie 10",
+    "11": "Pokolenie 11",
+    "12": "Pokolenie 12"
+  },
+  "akty": {},
+  "pary": [
+    {
+      "id": "jan-i-alina",
+      "pokolenie": 1,
+      "on": {"imie": "Jan", "nazwisko": "Jaczun"},
+      "ona": {"imie": "Alina", "nazwisko": ""}
+    }
+  ]
+}
