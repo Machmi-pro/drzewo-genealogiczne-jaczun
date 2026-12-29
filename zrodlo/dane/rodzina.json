@@ -253,8 +253,8 @@
       "Jaczun"
      ]
     ],
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (26 lat). Nazwisko panieńskie w aktach: „Мешкюнцевна” (1896), „изъ Мишкюнцевъ” (1897). W Genetece Miszkuniec, Mieszkuniec, Mieszuniec i Miszkinis.",
-    "ur": "ok. 1870",
+    "uwaga": "Rok urodzenia według Geneteki (akt nr 89/1870). Nazwisko panieńskie w aktach: „Мешкюнцевна” (1896), „изъ Мишкюнцевъ” (1897). W Genetece Miszkuniec, Mieszkuniec, Mieszuniec i Miszkinis.",
+    "ur": "1870",
     "ojciec": "Mateusz Miszkuniec",
     "matka": "Konstancja z d. Walentynowicz",
     "rodzice": "mateusz-i-konstancja"
@@ -584,17 +584,36 @@
    "pokolenie": 3,
    "on": {
     "imie": "Mateusz",
-    "nazwisko": "Miszkuniec"
+    "nazwisko": "Miszkuniec",
+    "ur": "prawd. 1818",
+    "ur_miejsce": "Żukańce",
+    "ojciec": "Szymon Miszkuniec",
+    "matka": "Marianna z d. Marcinkiewicz",
+    "rodzice": "szymon-i-marianna",
+    "fakty": [
+     [
+      "Ślub",
+      "1864, Niemenczyn"
+     ]
+    ],
+    "uwaga": "Urodzenie z 1818 roku najpewniej dotyczy tego Mateusza: zgadzają się imiona rodziców i Żukańce, skąd pochodziła jego córka Joanna. Wpis nie podaje nazwiska panieńskiego matki."
    },
    "ona": {
     "imie": "Konstancja",
     "nazwisko": "Walentynowicz",
     "fakty": [
      [
+      "Ślub",
+      "1864, Niemenczyn"
+     ],
+     [
       "Nazwisko po mężu",
       "Miszkuniec"
      ]
-    ]
+    ],
+    "ojciec": "Antoni Walentynowicz",
+    "matka": "Rozalia z d. Jankowska",
+    "rodzice": "antoni-i-rozalia-walentynowicz"
    },
    "dzieci": [
     {
@@ -603,6 +622,69 @@
     }
    ],
    "tresc": [
+    {
+     "tytul": "Ślub",
+     "lata": "1864",
+     "historie": [
+      {
+       "tytul": "Wpis o ślubie w Genetece",
+       "elementy": [
+        {
+         "akapit": "Mateusz i Konstancja pobrali się w parafii Niemenczyn w 1864 roku. Rodzicami Mateusza byli Szymon i Marianna z d. Marcinkiewicz, a rodzicami Konstancji Antoni i Rozalia z d. Jankowska. Jeśli Mateusz to chłopiec urodzony w Żukańcach w 1818 roku, w dniu ślubu miał około 46 lat. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenie Mateusz 1818 (bez numeru aktu), ślub 51/1864",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Dzieci w aktach",
+     "lata": "1865–1895",
+     "historie": [
+      {
+       "tytul": "Wpisy w Genetece",
+       "elementy": [
+        {
+         "akapit": "Geneteka podaje urodzenia dwojga dzieci: Jana i Joanny. Przy Janie matkę zapisano jako Katarzynę Walentynowicz, najpewniej przez pomyłkę zamiast Konstancji. Trzecie dziecko, Mariannę, znamy tylko z wpisu o zgonie z 1895 roku. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenia 179/1865, 89/1870, zgon 183/1895",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Niepewne wpisy",
+     "lata": "1895–1897",
+     "historie": [
+      {
+       "tytul": "Zgony Mateusza i Jana",
+       "elementy": [
+        {
+         "akapit": "W 1895 roku zapisano w Niemenczynie zgon Mateusza Mieszkuńca, bez imion rodziców. Mógł to być mąż Konstancji, ale indeks tego nie potwierdza. W 1897 roku zapisano zgon Jana, syna Mateusza, bez imienia matki. Mógł to być Jan urodzony w 1865 roku. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: zgony 200/1895, 54/1897",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
     {
      "tytul": "W aktach",
      "lata": "1896",
@@ -623,6 +705,21 @@
        ]
       }
      ]
+    }
+   ],
+   "lista_dzieci": [
+    {
+     "imie": "Jan",
+     "opis": "ur. 1865 (akt nr 179, Niemenczyn)"
+    },
+    {
+     "imie": "Joanna",
+     "strona": "jerzy-i-joanna",
+     "opis": "ur. 1870 (akt nr 89, Niemenczyn)"
+    },
+    {
+     "imie": "Marianna",
+     "opis": "zm. 1895 (akt nr 183, Niemenczyn)"
     }
    ]
   },
@@ -1324,6 +1421,107 @@
          "przypis": {
           "etykieta": "Źródło:",
           "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 37/1827",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "szymon-i-marianna",
+   "pokolenie": 4,
+   "on": {
+    "imie": "Szymon",
+    "nazwisko": "Miszkuniec"
+   },
+   "ona": {
+    "imie": "Marianna",
+    "nazwisko": "Marcinkiewicz",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Miszkuniec"
+     ]
+    ]
+   },
+   "dzieci": [
+    {
+     "imie": "Mateusz",
+     "strona": "mateusz-i-konstancja"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "W aktach",
+     "lata": "1818–1864",
+     "historie": [
+      {
+       "tytul": "Urodzenie i ślub syna Mateusza",
+       "elementy": [
+        {
+         "akapit": "Szymon i Marianna są zapisani w Genetece jako rodzice Mateusza przy ślubie z 1864 roku. Te same imiona rodziców ma Mateusz urodzony w 1818 roku w Żukańcach, najpewniej ten sam. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenie Mateusz 1818 (bez numeru aktu), ślub 51/1864",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "lista_dzieci": [
+    {
+     "imie": "Mateusz",
+     "strona": "mateusz-i-konstancja",
+     "opis": "ur. prawdopodobnie 1818, Żukańce"
+    }
+   ]
+  },
+  {
+   "id": "antoni-i-rozalia-walentynowicz",
+   "pokolenie": 4,
+   "on": {
+    "imie": "Antoni",
+    "nazwisko": "Walentynowicz"
+   },
+   "ona": {
+    "imie": "Rozalia",
+    "nazwisko": "Jankowska",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Walentynowicz"
+     ]
+    ]
+   },
+   "dzieci": [
+    {
+     "imie": "Konstancja",
+     "strona": "mateusz-i-konstancja"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "W aktach",
+     "lata": "1864",
+     "historie": [
+      {
+       "tytul": "Ślub córki Konstancji",
+       "elementy": [
+        {
+         "akapit": "Antoni i Rozalia są zapisani w Genetece jako rodzice Konstancji przy ślubie z 1864 roku. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 51/1864",
           "url": "https://geneteka.genealodzy.pl/"
          }
         }
