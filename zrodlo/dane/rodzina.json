@@ -59,6 +59,22 @@
     "syna włościan Michała i Rozalii z Rodziewiczów Jaczunów, prawowitych małżonków, z córką włościan Mateusza i Konstancji z Walentynowiczów Miszkuńców, prawowitych małżonków, połączył związkiem małżeńskim i uroczyście wobec Kościoła pobłogosławił w obecności wiarygodnych świadków: Hieronima Walentynowicza, Feliksa Trypuckiego [?], Ignacego Borkowskiego i Adolfa Walentynowicza."
    ],
    "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu). „Забилетный солдатъ” to żołnierz zwolniony ze służby na urlop. Nazwisko świadka Feliksa jest niepewne, a „Шишкевичъ” oddano jako Szyszkiewicz."
+  },
+  "michal-i-rozalia-1859": {
+   "jezyk": "rosyjski",
+   "oryginal": [
+    "Ячуновъ. № 52. [Число вѣнчанія:] 22.",
+    "Тысяча восемь сотъ пятьдесятъ девятаго года Ноября двадцать втораго дня въ Неменчинскомъ приходскомъ Римско-Католическомъ Костелѣ Ксендзъ Адамъ Коленда Викарій сего Костела по троекратномъ оглашеніи изъ коихъ первое восьмаго, второе пятнадцатаго а третье двадцать втораго Ноября предъ народомъ собравшимся на литургію сдѣланы.",
+    "Крестьянъ Михала Ячуна тридцати четырехъ лѣтъ юношу изъ мѣстечка Неменчина съ Розаліею Родзевичевною двадцати двухъ лѣтъ дѣвицею изъ застенка Крывелоужи [?] обоихъ сего Неменчинскаго Костела прихожанъ по сдѣланіи предварительно строгаго съ обѣихъ сторонъ на письмѣ изъясненнаго изслѣдованія о препятствіяхъ къ бракосочетанію и по неоткрытіи никакихъ а равно по изъявленному отъ обѣихъ лицъ взаимному согласію внѣшними знаками обнаруженному.",
+    "Крестьянъ Антонего и Розаліи урожденной Яцкевичевны Ячуновъ, законныхъ супруговъ, сына съ Крестьянъ Іозефа и Марьянны урожденной Зенкевичевны Родзевичевъ, законныхъ супруговъ, дочерью бракомъ сочеталъ и въ лицѣ Костела торжественно поблагословилъ въ присутствіи вѣры достойныхъ свидѣтелей: Кароля Буйлы, Яна Ячуна, Антонего Трабуця [?], Іозефа Родзевича, Яна Родзевича, Казимержа Паршуты и многихъ другихъ при томъ находившихся."
+   ],
+   "przeklad": [
+    "Jaczunowie. Nr 52. [Dzień ślubu:] 22.",
+    "Tysiąc osiemset pięćdziesiątego dziewiątego roku, dwudziestego drugiego dnia listopada, w niemenczyńskim parafialnym kościele rzymskokatolickim ksiądz Adam Kolenda, wikariusz tegoż kościoła, po trzykrotnych zapowiedziach, z których pierwsza ósmego, druga piętnastego, a trzecia dwudziestego drugiego listopada wygłoszone zostały wobec ludu zebranego na liturgii,",
+    "włościan: Michała Jaczuna, lat trzydzieści cztery, kawalera, z miasteczka Niemenczyn, z Rozalią Rodziewiczówną, lat dwadzieścia dwa, panną, z zaścianka Krywelouża [?], oboje parafian tegoż niemenczyńskiego kościoła, po uprzednim ścisłym, spisanym badaniu obu stron co do przeszkód do zawarcia małżeństwa i niewykryciu żadnych, a także po wyrażeniu przez oboje wzajemnej zgody, okazanej zewnętrznymi znakami,",
+    "syna włościan Antoniego i Rozalii urodzonej Jackiewicz Jaczunów, prawowitych małżonków, z córką włościan Józefa i Marianny urodzonej Zenkiewicz Rodziewiczów, prawowitych małżonków, połączył związkiem małżeńskim i uroczyście wobec Kościoła pobłogosławił w obecności wiarygodnych świadków: Karola Bujły, Jana Jaczuna, Antoniego Trabucia [?], Józefa Rodziewicza, Jana Rodziewicza, Kazimierza Parszuty i wielu innych przy tym obecnych."
+   ],
+   "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu). Nazwa zaścianka („изъ застенка Крывелоужи”) i nazwisko świadka Antoniego są niepewne."
   }
  },
  "pary": [
@@ -188,11 +204,11 @@
       "Юрій Ячунъ, żołnierz urlopowany, z włościan gminy niemenczyńskiej"
      ]
     ],
-    "ur": "ok. 1868",
+    "ur": "1871",
     "ojciec": "Michał Jaczun",
     "matka": "Rozalia z d. Rodziewicz",
     "rodzice": "michal-i-rozalia",
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (28 lat)."
+    "uwaga": "Rok urodzenia według Geneteki (Niemenczyn, akt nr 142/1871). Akt ślubu z 1896 podaje 28 lat, co dawałoby ok. 1868."
    },
    "ona": {
     "imie": "Joanna",
@@ -241,7 +257,7 @@
          }
         },
         {
-         "akapit": "Jerzy i Joanna pobrali się w kościele w Niemenczynie 25 października 1896 roku (13 października starego stylu). Jerzy miał 28 lat, był urlopowanym żołnierzem i pochodził z Wilkorojścia. Joanna miała 26 lat i pochodziła z Żukańców, gdzie rok później urodził się ich syn Jan. Ślubu udzielił proboszcz, ks. Józef Szyszkiewicz."
+         "akapit": "Jerzy i Joanna pobrali się w kościele w Niemenczynie 25 października 1896 roku (13 października starego stylu). Jerzy według aktu miał 28 lat, był urlopowanym żołnierzem i pochodził z Wilkorojścia. Joanna miała 26 lat i pochodziła z Żukańców, gdzie rok później urodził się ich syn Jan. Ślubu udzielił proboszcz, ks. Józef Szyszkiewicz."
         },
         {
          "akapit": "Świadkami byli Hieronim Walentynowicz, Feliks Trypucki (nazwisko niepewne), Ignacy Borkowski i Adolf Walentynowicz."
@@ -335,17 +351,45 @@
    "pokolenie": 3,
    "on": {
     "imie": "Michał",
-    "nazwisko": "Jaczun"
+    "nazwisko": "Jaczun",
+    "ur": "ok. 1825",
+    "ojciec": "Antoni Jaczun",
+    "matka": "Rozalia z d. Jackiewicz",
+    "rodzice": "antoni-i-rozalia",
+    "fakty": [
+     [
+      "Ślub",
+      "4 grudnia 1859, Niemenczyn"
+     ],
+     [
+      "Mieszkał",
+      "Niemenczyn (1859)"
+     ]
+    ],
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (34 lata)."
    },
    "ona": {
     "imie": "Rozalia",
     "nazwisko": "Rodziewicz",
     "fakty": [
      [
+      "Ślub",
+      "4 grudnia 1859, Niemenczyn"
+     ],
+     [
+      "Mieszkała",
+      "zaścianek Krywelouża (1859), nazwa niepewna"
+     ],
+     [
       "Nazwisko po mężu",
       "Jaczun"
      ]
-    ]
+    ],
+    "ur": "ok. 1837",
+    "ojciec": "Józef Rodziewicz",
+    "matka": "Marianna z d. Zenkiewicz",
+    "rodzice": "jozef-i-marianna",
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (22 lata)."
    },
    "dzieci": [
     {
@@ -354,6 +398,66 @@
     }
    ],
    "tresc": [
+    {
+     "tytul": "Ślub",
+     "lata": "4 grudnia 1859",
+     "historie": [
+      {
+       "tytul": "Akt ślubu Michała i Rozalii",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/michal-i-rozalia-akt-slubu-1859.jpg",
+          "podpis": "Akt ślubu Michała i Rozalii, w języku rosyjskim",
+          "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 52/1859. ePaveldas",
+          "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-30/original/0144-F4B0F773CA207F39357E57C4736D31B4.jpg",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Michał i Rozalia pobrali się w kościele w Niemenczynie 4 grudnia 1859 roku (22 listopada starego stylu). Michał miał 34 lata i pochodził z miasteczka Niemenczyn. Rozalia miała 22 lata i pochodziła z zaścianka w tej samej parafii. Ślubu udzielił wikariusz, ks. Adam Kolenda."
+        },
+        {
+         "akapit": "Świadkami byli Karol Bujło, Jan Jaczun, Antoni Trabuć (nazwisko niepewne), Józef Rodziewicz, Jan Rodziewicz i Kazimierz Parszuta."
+        },
+        {
+         "akt": "michal-i-rozalia-1859"
+        },
+        {
+         "galeria": [
+          {
+           "plik": "skany/michal-i-rozalia-akt-slubu-1859-strona.jpg",
+           "podpis": "Cała karta księgi ślubów, akty nr 48–53",
+           "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 52/1859. ePaveldas",
+           "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-30/original/0144-F4B0F773CA207F39357E57C4736D31B4.jpg"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Dzieci w aktach",
+     "lata": "1860–1876",
+     "historie": [
+      {
+       "tytul": "Wpisy w Genetece",
+       "elementy": [
+        {
+         "akapit": "Geneteka podaje ośmioro dzieci Michała i Rozalii, wszystkie z parafii Niemenczyn. Adolf i Konstanty mają kolejne numery aktów z 1864 roku, więc byli najpewniej bliźniakami. W 1876 roku zapisano zgon Rozalii, córki Michała i Rozalii, najpewniej tej urodzonej w 1862."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenia 189/1860, 51/1862, 58/1864, 59/1864, 84/1866, 307/1868, 142/1871, 28/1874, zgon 62/1876",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
     {
      "tytul": "W aktach",
      "lata": "1896",
@@ -374,6 +478,41 @@
        ]
       }
      ]
+    }
+   ],
+   "lista_dzieci": [
+    {
+     "imie": "Salomea",
+     "opis": "ur. 1860 (akt nr 189, Niemenczyn)"
+    },
+    {
+     "imie": "Rozalia",
+     "opis": "ur. 1862 (akt nr 51, Niemenczyn), zm. 1876 (akt nr 62, Niemenczyn)"
+    },
+    {
+     "imie": "Adolf",
+     "opis": "ur. 1864 (akt nr 58, Niemenczyn)"
+    },
+    {
+     "imie": "Konstanty",
+     "opis": "ur. 1864 (akt nr 59, Niemenczyn)"
+    },
+    {
+     "imie": "Ignacy",
+     "opis": "ur. 1866 (akt nr 84, Niemenczyn)"
+    },
+    {
+     "imie": "Helena",
+     "opis": "ur. 1868 (akt nr 307, Niemenczyn)"
+    },
+    {
+     "imie": "Jerzy",
+     "strona": "jerzy-i-joanna",
+     "opis": "ur. 1871 (akt nr 142, Niemenczyn)"
+    },
+    {
+     "imie": "Anna",
+     "opis": "ur. 1874 (akt nr 28, Niemenczyn)"
     }
    ]
   },
@@ -416,6 +555,100 @@
           "etykieta": "Źródło:",
           "tekst": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 72/1896. ePaveldas",
           "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-13/original/0056-AE740E47FB37F20C0298AFD62263F712.jpg"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "antoni-i-rozalia",
+   "pokolenie": 4,
+   "on": {
+    "imie": "Antoni",
+    "nazwisko": "Jaczun"
+   },
+   "ona": {
+    "imie": "Rozalia",
+    "nazwisko": "Jackiewicz",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Jaczun"
+     ]
+    ]
+   },
+   "dzieci": [
+    {
+     "imie": "Michał",
+     "strona": "michal-i-rozalia"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "W aktach",
+     "lata": "1859",
+     "historie": [
+      {
+       "tytul": "Ślub syna Michała",
+       "elementy": [
+        {
+         "akapit": "Antoni i Rozalia są zapisani jako rodzice Michała w akcie ślubu z 1859 roku. Byli włościanami. Skan i pełny tekst aktu są na stronie Michała i Rozalii."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 52/1859. ePaveldas",
+          "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-30/original/0144-F4B0F773CA207F39357E57C4736D31B4.jpg"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jozef-i-marianna",
+   "pokolenie": 4,
+   "on": {
+    "imie": "Józef",
+    "nazwisko": "Rodziewicz"
+   },
+   "ona": {
+    "imie": "Marianna",
+    "nazwisko": "Zenkiewicz",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Rodziewicz"
+     ]
+    ]
+   },
+   "dzieci": [
+    {
+     "imie": "Rozalia",
+     "strona": "michal-i-rozalia"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "W aktach",
+     "lata": "1859",
+     "historie": [
+      {
+       "tytul": "Ślub córki Rozalii",
+       "elementy": [
+        {
+         "akapit": "Józef i Marianna są zapisani jako rodzice Rozalii w akcie ślubu z 1859 roku. Byli włościanami. Skan i pełny tekst aktu są na stronie Michała i Rozalii."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 52/1859. ePaveldas",
+          "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-30/original/0144-F4B0F773CA207F39357E57C4736D31B4.jpg"
          }
         }
        ]
