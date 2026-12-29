@@ -75,6 +75,22 @@
     "syna włościan Antoniego i Rozalii urodzonej Jackiewicz Jaczunów, prawowitych małżonków, z córką włościan Józefa i Marianny urodzonej Zenkiewicz Rodziewiczów, prawowitych małżonków, połączył związkiem małżeńskim i uroczyście wobec Kościoła pobłogosławił w obecności wiarygodnych świadków: Karola Bujły, Jana Jaczuna, Antoniego Trabucia [?], Józefa Rodziewicza, Jana Rodziewicza, Kazimierza Parszuty i wielu innych przy tym obecnych."
    ],
    "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu). Nazwa zaścianka („изъ застенка Крывелоужи”) i nazwisko świadka Antoniego są niepewne."
+  },
+  "jerzy-1871": {
+   "jezyk": "rosyjski",
+   "oryginal": [
+    "[Фамилія окрещеннаго:] Ячуновъ. № 142. [Мужескаго пола:] 63. [Числа: рожденія] 24. [крещенія] 28.",
+    "Года тысяча восемь сотъ семьдесятъ перваго Апрѣля двадцать восьмого дня въ Неменчинскомъ РК приходскомъ костелѣ окрещенъ младенецъ по имяни Юрій кс. Врублевскимъ съ совершеніемъ всѣхъ обрядовъ таинства.",
+    "Крестьянъ Михаила и Розаліи изъ Родзевичевъ Ячуновъ зак. суп. сынъ родившійся сего года и м[ѣся]ца двадцать четвертого дня въ застенку Вилкоройсцяхъ.",
+    "Воспріемниками были Тадеушъ Мацишевскій съ Розаліею Киткевичевою."
+   ],
+   "przeklad": [
+    "[Nazwisko ochrzczonego:] Jaczun. Nr 142. [Chłopcy:] 63. [Dzień urodzenia:] 24. [Dzień chrztu:] 28.",
+    "Roku tysiąc osiemset siedemdziesiątego pierwszego, dwudziestego ósmego dnia kwietnia, w niemenczyńskim rzymskokatolickim kościele parafialnym ochrzczone zostało niemowlę imieniem Jerzy przez ks. Wróblewskiego, z dopełnieniem wszystkich obrzędów sakramentu.",
+    "Włościan Michała i Rozalii z Rodziewiczów Jaczunów, prawowitych małżonków, syn, urodzony tegoż roku i miesiąca, dwudziestego czwartego dnia, w zaścianku Wilkorojście.",
+    "Rodzicami chrzestnymi byli Tadeusz Maciszewski z Rozalią Kitkiewiczową."
+   ],
+   "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu)."
   }
  },
  "pary": [
@@ -192,6 +208,10 @@
     "nazwisko": "Jaczun",
     "fakty": [
      [
+      "Chrzest",
+      "10 maja 1871, Niemenczyn"
+     ],
+     [
       "Ślub",
       "25 października 1896, Niemenczyn"
      ],
@@ -208,7 +228,9 @@
     "ojciec": "Michał Jaczun",
     "matka": "Rozalia z d. Rodziewicz",
     "rodzice": "michal-i-rozalia",
-    "uwaga": "Rok urodzenia według Geneteki (Niemenczyn, akt nr 142/1871). Akt ślubu z 1896 podaje 28 lat, co dawałoby ok. 1868."
+    "uwaga": "W akcie chrztu daty starego stylu: urodzony 24 kwietnia, ochrzczony 28 kwietnia 1871. W akcie ślubu z 1896 podano wiek 28 lat, choć miał 25.",
+    "ur_data": "6 maja 1871",
+    "ur_miejsce": "Wilkorojście"
    },
    "ona": {
     "imie": "Joanna",
@@ -241,6 +263,42 @@
    ],
    "tresc": [
     {
+     "tytul": "Dzieciństwo",
+     "lata": "1871",
+     "historie": [
+      {
+       "tytul": "Akt chrztu Jerzego",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/jerzy-akt-chrztu-1871.jpg",
+          "podpis": "Akt chrztu Jerzego, w języku rosyjskim",
+          "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt chrztu nr 142/1871. ePaveldas",
+          "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-34/original/0103-9F4B69C3E113AEF6177C46BD5E4A0FDF.jpg",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Jerzy urodził się 6 maja 1871 roku (24 kwietnia starego stylu) w zaścianku Wilkorojście. Ochrzcił go 10 maja (28 kwietnia starego stylu) w kościele w Niemenczynie ks. Wróblewski. Rodzicami chrzestnymi zostali Tadeusz Maciszewski i Rozalia Kitkiewiczowa."
+        },
+        {
+         "akt": "jerzy-1871"
+        },
+        {
+         "galeria": [
+          {
+           "plik": "skany/jerzy-akt-chrztu-1871-strona.jpg",
+           "podpis": "Cała karta księgi chrztów, akty nr 139–143",
+           "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt chrztu nr 142/1871. ePaveldas",
+           "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-34/original/0103-9F4B69C3E113AEF6177C46BD5E4A0FDF.jpg"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
      "tytul": "Ślub",
      "lata": "25 października 1896",
      "historie": [
@@ -257,7 +315,7 @@
          }
         },
         {
-         "akapit": "Jerzy i Joanna pobrali się w kościele w Niemenczynie 25 października 1896 roku (13 października starego stylu). Jerzy według aktu miał 28 lat, był urlopowanym żołnierzem i pochodził z Wilkorojścia. Joanna miała 26 lat i pochodziła z Żukańców, gdzie rok później urodził się ich syn Jan. Ślubu udzielił proboszcz, ks. Józef Szyszkiewicz."
+         "akapit": "Jerzy i Joanna pobrali się w kościele w Niemenczynie 25 października 1896 roku (13 października starego stylu). Jerzy miał 25 lat (w akcie wpisano 28), był urlopowanym żołnierzem i pochodził z Wilkorojścia. Joanna miała 26 lat i pochodziła z Żukańców, gdzie rok później urodził się ich syn Jan. Ślubu udzielił proboszcz, ks. Józef Szyszkiewicz."
         },
         {
          "akapit": "Świadkami byli Hieronim Walentynowicz, Feliks Trypucki (nazwisko niepewne), Ignacy Borkowski i Adolf Walentynowicz."
@@ -508,7 +566,7 @@
     {
      "imie": "Jerzy",
      "strona": "jerzy-i-joanna",
-     "opis": "ur. 1871 (akt nr 142, Niemenczyn)"
+     "opis": "ur. 6 maja 1871, Wilkorojście"
     },
     {
      "imie": "Anna",
