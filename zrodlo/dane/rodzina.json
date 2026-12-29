@@ -42,7 +42,7 @@
     "Rodzicami chrzestnymi byli Ignacy Jaczun z Kazimierą Walentynowiczówną, panną.",
     "[Późniejszy dopisek po polsku:] Jan Jaczun poślubił Alinę Stefanowiczównę w t[utejszym] k[ościele] 6 października 1931."
    ],
-   "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu). Skrót „Зап. сол.” odczytano jako „запасного солдата” (żołnierza rezerwy), a „w t. K.” jako „w tutejszym kościele”. Nazwisko panieńskie matki w akcie: „изъ Мишкюнцевъ”, polska pisownia (Miszkuniec) do potwierdzenia."
+   "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu). Skrót „Зап. сол.” odczytano jako „запасного солдата” (żołnierza rezerwy), a „w t. K.” jako „w tutejszym kościele”. Nazwisko panieńskie matki w akcie: „изъ Мишкюнцевъ”, pisownia Miszkuniec według Geneteki (akt nr 232/1905)."
   }
  },
  "pary": [
@@ -174,7 +174,7 @@
       "Jaczun"
      ]
     ],
-    "uwaga": "Nazwisko panieńskie w akcie: „изъ Мишкюнцевъ”, polska pisownia do potwierdzenia."
+    "uwaga": "Nazwisko panieńskie w akcie z 1897: „изъ Мишкюнцевъ”. W Genetece zapisane też jako Mieszkuniec, Mieszuniec i Miszkinis."
    },
    "dzieci": [
     {
@@ -203,6 +203,50 @@
        ]
       }
      ]
+    },
+    {
+     "tytul": "Pozostałe dzieci",
+     "lata": "1900–1907",
+     "historie": [
+      {
+       "tytul": "Wpisy w Genetece",
+       "elementy": [
+        {
+         "akapit": "Geneteka podaje czworo młodszych dzieci Jerzego i Joanny, wszystkie z parafii Niemenczyn: Kazimierę, Benedykta, Honoratę i Jerzego. W 1907 roku zapisano zgon Jerzego, syna Jerzego i Joanny, najpewniej tego urodzonego dwa lata wcześniej."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenia 285/1900, 329/1902, 41/1904, 232/1905, zgon 196/1907",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "lista_dzieci": [
+    {
+     "imie": "Jan",
+     "strona": "jan-i-alina",
+     "opis": "ur. 27 sierpnia 1897, Żukańce"
+    },
+    {
+     "imie": "Kazimiera",
+     "opis": "ur. 1900 (akt nr 285, Niemenczyn)"
+    },
+    {
+     "imie": "Benedykt",
+     "opis": "ur. 1902 (akt nr 329, Niemenczyn)"
+    },
+    {
+     "imie": "Honorata",
+     "opis": "ur. 1904 (akt nr 41, Niemenczyn)"
+    },
+    {
+     "imie": "Jerzy",
+     "opis": "ur. 1905 (akt nr 232, Niemenczyn), zm. 1907 (akt nr 196, Niemenczyn)"
     }
    ]
   }
