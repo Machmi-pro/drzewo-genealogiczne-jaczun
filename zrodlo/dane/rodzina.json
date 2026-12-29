@@ -752,7 +752,9 @@
       "Nazwisko po mężu",
       "Stefanowicz"
      ]
-    ]
+    ],
+    "ur": "1862",
+    "uwaga": "Rok urodzenia według indeksu Geneteki (Niemenczyn, akt nr 232/1862), bez wglądu w skan."
    },
    "dzieci": [
     {
@@ -936,17 +938,33 @@
    "pokolenie": 3,
    "on": {
     "imie": "Jerzy",
-    "nazwisko": "Wojtkiewicz"
+    "nazwisko": "Wojtkiewicz",
+    "ojciec": "Wawrzyniec Wojtkiewicz",
+    "matka": "Katarzyna z d. Iwaniec",
+    "rodzice": "wawrzyniec-i-katarzyna",
+    "fakty": [
+     [
+      "Ślub",
+      "1857, Niemenczyn"
+     ]
+    ]
    },
    "ona": {
     "imie": "Franciszka",
     "nazwisko": "Kozłowska",
     "fakty": [
      [
+      "Ślub",
+      "1857, Niemenczyn"
+     ],
+     [
       "Nazwisko po mężu",
       "Wojtkiewicz"
      ]
-    ]
+    ],
+    "ojciec": "Józef Kozłowski",
+    "matka": "Rozalia z d. Czaplińska",
+    "rodzice": "jozef-i-rozalia"
    },
    "dzieci": [
     {
@@ -955,6 +973,48 @@
     }
    ],
    "tresc": [
+    {
+     "tytul": "Ślub",
+     "lata": "1857",
+     "historie": [
+      {
+       "tytul": "Wpis o ślubie w Genetece",
+       "elementy": [
+        {
+         "akapit": "Jerzy i Franciszka pobrali się w parafii Niemenczyn w 1857 roku. Rodzicami Jerzego byli Wawrzyniec i Katarzyna z d. Iwaniec, a rodzicami Franciszki Józef i Rozalia z d. Czaplińska. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 16/1857",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Dzieci w aktach",
+     "lata": "1861–1862",
+     "historie": [
+      {
+       "tytul": "Wpisy w Genetece",
+       "elementy": [
+        {
+         "akapit": "Geneteka podaje dwoje dzieci Jerzego i Franciszki: Aleksandra i Antoninę. Urodzenia z lat 1829–1859 nie są w Genetece zindeksowane dla tej parafii, więc starszych dzieci może brakować. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenia 127/1861, 232/1862",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
     {
      "tytul": "W aktach",
      "lata": "1886",
@@ -969,6 +1029,111 @@
          "przypis": {
           "etykieta": "Źródło:",
           "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 72/1886",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "lista_dzieci": [
+    {
+     "imie": "Aleksander",
+     "opis": "ur. 1861 (akt nr 127)"
+    },
+    {
+     "imie": "Antonina",
+     "strona": "antoni-i-antonina",
+     "opis": "ur. 1862 (akt nr 232)"
+    }
+   ]
+  },
+  {
+   "id": "wawrzyniec-i-katarzyna",
+   "pokolenie": 4,
+   "on": {
+    "imie": "Wawrzyniec",
+    "nazwisko": "Wojtkiewicz"
+   },
+   "ona": {
+    "imie": "Katarzyna",
+    "nazwisko": "Iwaniec",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Wojtkiewicz"
+     ]
+    ]
+   },
+   "dzieci": [
+    {
+     "imie": "Jerzy",
+     "strona": "jerzy-i-franciszka"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "W aktach",
+     "lata": "1857",
+     "historie": [
+      {
+       "tytul": "Ślub syna Jerzego",
+       "elementy": [
+        {
+         "akapit": "Wawrzyniec i Katarzyna są zapisani w Genetece jako rodzice Jerzego przy ślubie z 1857 roku. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 16/1857",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jozef-i-rozalia",
+   "pokolenie": 4,
+   "on": {
+    "imie": "Józef",
+    "nazwisko": "Kozłowski"
+   },
+   "ona": {
+    "imie": "Rozalia",
+    "nazwisko": "Czaplińska",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Kozłowska"
+     ]
+    ]
+   },
+   "dzieci": [
+    {
+     "imie": "Franciszka",
+     "strona": "jerzy-i-franciszka"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "W aktach",
+     "lata": "1857",
+     "historie": [
+      {
+       "tytul": "Ślub córki Franciszki",
+       "elementy": [
+        {
+         "akapit": "Józef i Rozalia są zapisani w Genetece jako rodzice Franciszki przy ślubie z 1857 roku. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 16/1857",
           "url": "https://geneteka.genealodzy.pl/"
          }
         }
