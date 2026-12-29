@@ -726,14 +726,16 @@
     "imie": "Antoni",
     "nazwisko": "Stefanowicz",
     "ojciec": "Onufry Stefanowicz",
-    "matka": "Anna z d. Bebko (?)",
+    "matka": "Anna z d. Bebko",
     "rodzice": "onufry-i-anna",
     "fakty": [
      [
       "Ślub",
       "1886, Niemenczyn"
      ]
-    ]
+    ],
+    "ur": "1860",
+    "uwaga": "Rok urodzenia według indeksu Geneteki (Niemenczyn, akt nr 176/1860), bez wglądu w skan."
    },
    "ona": {
     "imie": "Antonina",
@@ -861,7 +863,7 @@
       "Stefanowicz"
      ]
     ],
-    "uwaga": "Nazwisko panieńskie niepewne, w indeksie: „Bebko ?”."
+    "uwaga": "Nazwisko panieńskie w indeksie Geneteki: Bebko (1866, 1871, 1886 ze znakiem zapytania) i Bobko (1860)."
    },
    "dzieci": [
     {
@@ -870,6 +872,27 @@
     }
    ],
    "tresc": [
+    {
+     "tytul": "Dzieci w aktach",
+     "lata": "1860–1871",
+     "historie": [
+      {
+       "tytul": "Wpisy w Genetece",
+       "elementy": [
+        {
+         "akapit": "Geneteka podaje w parafii Niemenczyn urodzenia Antoniego, Urszuli i Racheli, dzieci Onufrego i Anny. Przy urodzeniu Urszuli nie ma nazwiska matki. W 1871 roku zapisano zgon Urszuli, najpewniej tej urodzonej w 1863. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów. Lista dzieci może być niepełna."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenia 176/1860, 171/1863, 132/1866, zgon 194/1871",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
     {
      "tytul": "W aktach",
      "lata": "1886",
@@ -890,6 +913,21 @@
        ]
       }
      ]
+    }
+   ],
+   "lista_dzieci": [
+    {
+     "imie": "Antoni",
+     "strona": "antoni-i-antonina",
+     "opis": "ur. 1860 (akt nr 176)"
+    },
+    {
+     "imie": "Urszula",
+     "opis": "ur. 1863 (akt nr 171), zm. 1871 (akt nr 194)"
+    },
+    {
+     "imie": "Rachela",
+     "opis": "ur. 1866 (akt nr 132)"
     }
    ]
   },
