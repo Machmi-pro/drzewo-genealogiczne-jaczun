@@ -127,7 +127,11 @@
       "6 października 1931, Niemenczyn"
      ]
     ],
-    "uwaga": "Nazwisko i data ślubu według dopisku przy akcie chrztu Jana."
+    "uwaga": "Rok urodzenia i rodzice według indeksu Geneteki (Niemenczyn, akt nr 8/1907), bez wglądu w skan. Nazwisko i data ślubu według dopisku przy akcie chrztu Jana.",
+    "ur": "1907",
+    "ojciec": "Antoni Stefanowicz",
+    "matka": "Antonina z d. Wojtkiewicz",
+    "rodzice": "antoni-i-antonina"
    },
    "tresc": [
     {
@@ -707,6 +711,227 @@
           "etykieta": "Źródło:",
           "tekst": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 52/1859. ePaveldas",
           "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-30/original/0144-F4B0F773CA207F39357E57C4736D31B4.jpg"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "antoni-i-antonina",
+   "pokolenie": 2,
+   "on": {
+    "imie": "Antoni",
+    "nazwisko": "Stefanowicz",
+    "ojciec": "Onufry Stefanowicz",
+    "matka": "Anna z d. Bebko (?)",
+    "rodzice": "onufry-i-anna",
+    "fakty": [
+     [
+      "Ślub",
+      "1886, Niemenczyn"
+     ]
+    ]
+   },
+   "ona": {
+    "imie": "Antonina",
+    "nazwisko": "Wojtkiewicz",
+    "ojciec": "Jerzy Wojtkiewicz",
+    "matka": "Franciszka z d. Kozłowska",
+    "rodzice": "jerzy-i-franciszka",
+    "fakty": [
+     [
+      "Ślub",
+      "1886, Niemenczyn"
+     ],
+     [
+      "Nazwisko po mężu",
+      "Stefanowicz"
+     ]
+    ]
+   },
+   "dzieci": [
+    {
+     "imie": "Alina",
+     "strona": "jan-i-alina"
+    }
+   ],
+   "lista_dzieci": [
+    {
+     "imie": "Bolesław",
+     "opis": "ur. 1887 (akt nr 150); ślub 1919 z Genowefą Walentynowicz (akt nr 54)"
+    },
+    {
+     "imie": "Alfons",
+     "opis": "ur. 1889 (akt nr 198), zm. 1918 (akt nr 235)"
+    },
+    {
+     "imie": "Franciszka",
+     "opis": "ur. 1892 (akt nr 33); ślub 1910 z Aleksandrem Wieliczko (akt nr 65)"
+    },
+    {
+     "imie": "Eleonora",
+     "opis": "ur. 1893 (akt nr 276); ślub 1918 z Franciszkiem Wojnowskim (akt nr 39)"
+    },
+    {
+     "imie": "Wacław",
+     "opis": "ur. 1896 (akt nr 116), zm. 1896 (akt nr 159)"
+    },
+    {
+     "imie": "Edward",
+     "opis": "ur. 1897 (akt nr 297), zm. 1898 (akt nr 106)"
+    },
+    {
+     "imie": "Witold",
+     "opis": "ur. 1899 (akt nr 208), zm. 1901 (akt nr 133)"
+    },
+    {
+     "imie": "Kazimierz (?)",
+     "opis": "ur. 1902 (akt nr 97); w indeksie matka Apolonia, do sprawdzenia"
+    },
+    {
+     "imie": "Alina",
+     "strona": "jan-i-alina",
+     "opis": "ur. 1907 (akt nr 8)"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "Ślub",
+     "lata": "1886",
+     "historie": [
+      {
+       "tytul": "Wpis o ślubie w Genetece",
+       "elementy": [
+        {
+         "akapit": "Antoni i Antonina pobrali się w parafii Niemenczyn w 1886 roku. Rodzicami Antoniego byli Onufry i Anna z d. Bebko (nazwisko w indeksie ze znakiem zapytania), a rodzicami Antoniny Jerzy i Franciszka z d. Kozłowska. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 72/1886",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Dzieci w aktach",
+     "lata": "1887–1919",
+     "historie": [
+      {
+       "tytul": "Wpisy w Genetece",
+       "elementy": [
+        {
+         "akapit": "Geneteka podaje ośmioro dzieci Antoniego i Antoniny: Bolesława, Alfonsa, Franciszkę, Eleonorę, Wacława, Edwarda, Witolda i Alinę. Wacław, Edward i Witold zmarli jako małe dzieci, a Alfons w 1918 roku. Wszystkie wpisy są z parafii Niemenczyn. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+        },
+        {
+         "akapit": "Przy Kazimierzu, urodzonym w 1902 roku, indeks podaje matkę Apolonię Wojtkiewicz zamiast Antoniny. Może to być pomyłka w imieniu albo dziecko innej pary. Rozstrzygnie to dopiero skan aktu nr 97/1902."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenia 150/1887, 198/1889, 33/1892, 276/1893, 116/1896, 297/1897, 208/1899, 97/1902, 8/1907; śluby 65/1910, 39/1918, 54/1919; zgony 159/1896, 106/1898, 133/1901, 235/1918",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onufry-i-anna",
+   "pokolenie": 3,
+   "on": {
+    "imie": "Onufry",
+    "nazwisko": "Stefanowicz"
+   },
+   "ona": {
+    "imie": "Anna",
+    "nazwisko": "Bebko",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Stefanowicz"
+     ]
+    ],
+    "uwaga": "Nazwisko panieńskie niepewne, w indeksie: „Bebko ?”."
+   },
+   "dzieci": [
+    {
+     "imie": "Antoni",
+     "strona": "antoni-i-antonina"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "W aktach",
+     "lata": "1886",
+     "historie": [
+      {
+       "tytul": "Ślub syna Antoniego",
+       "elementy": [
+        {
+         "akapit": "Onufry i Anna są zapisani w Genetece jako rodzice Antoniego przy ślubie z 1886 roku. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 72/1886",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jerzy-i-franciszka",
+   "pokolenie": 3,
+   "on": {
+    "imie": "Jerzy",
+    "nazwisko": "Wojtkiewicz"
+   },
+   "ona": {
+    "imie": "Franciszka",
+    "nazwisko": "Kozłowska",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Wojtkiewicz"
+     ]
+    ]
+   },
+   "dzieci": [
+    {
+     "imie": "Antonina",
+     "strona": "antoni-i-antonina"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "W aktach",
+     "lata": "1886",
+     "historie": [
+      {
+       "tytul": "Ślub córki Antoniny",
+       "elementy": [
+        {
+         "akapit": "Jerzy i Franciszka są zapisani w Genetece jako rodzice Antoniny przy ślubie z 1886 roku. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 72/1886",
+          "url": "https://geneteka.genealodzy.pl/"
          }
         }
        ]
