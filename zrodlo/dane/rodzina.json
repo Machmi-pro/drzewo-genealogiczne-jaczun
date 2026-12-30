@@ -141,6 +141,16 @@
     "Ciało jego w przepisanym czasie ks. Edward Dokurno pochował na cmentarzu parafialnym."
    ],
    "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu), w XX wieku o 13 dni wcześniejsze. „Katar żołądka” to dawna nazwa nieżytu (zapalenia) żołądka."
+  },
+  "antoni-i-rozalia-1827": {
+   "jezyk": "polski",
+   "oryginal": [
+    "Jaczunów. N. 37. [Dzień ślubu:] 24.",
+    "Tysiąc osmset dwudziestego siodmego dnia dwudziestego czwartego Października w Kościele parafijalnym Niemenczyńskim X. Maciey Hedyk [?] wikaryusz tego Kościoła po wyszłych trzech zapowiedziach, pierwszey dnia dziewiątego, drugiey szesnastego, trzeciey dwudziestego trzeciego w przytomności ludu na nabożeństwo zgromadzonego.",
+    "Pracowitych Antoniego Jaczuna młodzieńca lat dwadzieścia pięć z Rozalią Jackiewiczowną panną z Pilekolnia lat dwadzieścia siedm oboich tego Kościoła parafijan po ścisłym z obustron na piśmie uczynionym Examinie o przeszkodach do małżeństwa i po nieodkryciu żadney z nich, niemniey po oświadczeniu przez nowożeńców na takowy związek wzajemnego zgodzenia się znakami zewnętrznemi wyrażonego.",
+    "Pracowitych Antoniego i Maryany z Piatowiczów [?] Jaczunow ślubnych małżonków syna z pracowitych Mateusza i Maryany z Ławińskich Jackiewiczów ślubnych małżonków córką przez słowo czas teraźnieyszy oznaczaiące związkiem małżeńskim powiązał i w obliczu Kościoła uroczyście pobłogosławił przy świadkach wiary godnych mianowicie na ten cel użytych pracowici Wincenty Ingielewicz, Jerzy Trypucki."
+   ],
+   "uwaga": "Data w akcie jest według kalendarza juliańskiego (starego stylu). „Pracowity” to dawne określenie chłopa. Niepewne są nazwiska wikariusza (Hedyk) i matki Antoniego: skan dopuszcza też Piałowicz, a Geneteka podaje Piatowicz."
   }
  },
  "pary": [
@@ -736,13 +746,15 @@
     "fakty": [
      [
       "Ślub",
-      "1827, Niemenczyn (akt nr 37, Geneteka)"
+      "5 listopada 1827, Niemenczyn"
      ],
      [
       "Miejsce urodzenia dzieci",
       "Pilakolnie / Pilekolnie (1821–1827)"
      ]
-    ]
+    ],
+    "ur": "ok. 1802",
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (25 lat)."
    },
    "ona": {
     "imie": "Rozalia",
@@ -750,7 +762,11 @@
     "fakty": [
      [
       "Ślub",
-      "1827, Niemenczyn (akt nr 37, Geneteka)"
+      "5 listopada 1827, Niemenczyn"
+     ],
+     [
+      "Mieszkała",
+      "Pilekolnie (1827)"
      ],
      [
       "Miejsce urodzenia dzieci",
@@ -763,7 +779,9 @@
     ],
     "ojciec": "Mateusz Jackiewicz",
     "matka": "Marianna z d. Ławińska",
-    "rodzice": "mateusz-i-marianna"
+    "rodzice": "mateusz-i-marianna",
+    "ur": "ok. 1800",
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (27 lat)."
    },
    "dzieci": [
     {
@@ -772,6 +790,48 @@
     }
    ],
    "tresc": [
+    {
+     "tytul": "Ślub",
+     "lata": "5 listopada 1827",
+     "historie": [
+      {
+       "tytul": "Akt ślubu Antoniego i Rozalii",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/antoni-i-rozalia-akt-slubu-1827.jpg",
+          "podpis": "Akt ślubu Antoniego i Rozalii, w języku polskim",
+          "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 37/1827. FamilySearch",
+          "url": "https://www.familysearch.org/42c7886e-bd5c-4a93-b60e-ba3a4552e0d8",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Antoni i Rozalia pobrali się w kościele w Niemenczynie 5 listopada 1827 roku (24 października starego stylu). Antoni miał 25 lat i był kawalerem, Rozalia miała 27 lat, była panną i pochodziła z Pilekolni. Oboje byli chłopami. Ślubu udzielił wikariusz, ks. Maciej Hedyk (nazwisko niepewne)."
+        },
+        {
+         "akapit": "Świadkami byli Wincenty Ingielewicz i Jerzy Trypucki."
+        },
+        {
+         "akapit": "Karolina z 1821, Karolina z 1822 i zapewne także Michał z 1827 roku urodzili się przed tym ślubem, choć Geneteka podaje przy nich tych samych rodziców. Wyjaśnić to mogą dopiero ich akty chrztu."
+        },
+        {
+         "akt": "antoni-i-rozalia-1827"
+        },
+        {
+         "galeria": [
+          {
+           "plik": "skany/antoni-i-rozalia-akt-slubu-1827-strona.jpg",
+           "podpis": "Cała karta księgi ślubów, akty nr 37–42",
+           "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 37/1827. FamilySearch",
+           "url": "https://www.familysearch.org/42c7886e-bd5c-4a93-b60e-ba3a4552e0d8"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
     {
      "tytul": "W aktach",
      "lata": "1859",
@@ -1295,7 +1355,8 @@
       "Nazwisko po mężu",
       "Jaczun"
      ]
-    ]
+    ],
+    "uwaga": "Nazwisko panieńskie według Geneteki. W akcie ślubu syna można je czytać także jako Piałowicz."
    },
    "dzieci": [
     {
@@ -1303,12 +1364,34 @@
      "strona": "antoni-i-rozalia"
     }
    ],
-   "tresc": [],
+   "tresc": [
+    {
+     "tytul": "W aktach",
+     "lata": "1827",
+     "historie": [
+      {
+       "tytul": "Ślub syna Antoniego",
+       "elementy": [
+        {
+         "akapit": "Antoni i Marianna są zapisani jako rodzice Antoniego w akcie ślubu z 1827 roku. Byli chłopami. Skan i pełny tekst aktu są na stronie Antoniego i Rozalii."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 37/1827. FamilySearch",
+          "url": "https://www.familysearch.org/42c7886e-bd5c-4a93-b60e-ba3a4552e0d8"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "lista_dzieci": [
     {
      "imie": "Antoni",
      "strona": "antoni-i-rozalia",
-     "opis": "ślub 1827, Niemenczyn (akt nr 37)"
+     "opis": "ślub 5 listopada 1827, Niemenczyn"
     }
    ]
   },
@@ -1335,12 +1418,34 @@
      "strona": "antoni-i-rozalia"
     }
    ],
-   "tresc": [],
+   "tresc": [
+    {
+     "tytul": "W aktach",
+     "lata": "1827",
+     "historie": [
+      {
+       "tytul": "Ślub córki Rozalii",
+       "elementy": [
+        {
+         "akapit": "Mateusz i Marianna są zapisani jako rodzice Rozalii w akcie ślubu z 1827 roku. Byli chłopami. Skan i pełny tekst aktu są na stronie Antoniego i Rozalii."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 37/1827. FamilySearch",
+          "url": "https://www.familysearch.org/42c7886e-bd5c-4a93-b60e-ba3a4552e0d8"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "lista_dzieci": [
     {
      "imie": "Rozalia",
      "strona": "antoni-i-rozalia",
-     "opis": "ślub 1827, Niemenczyn (akt nr 37)"
+     "opis": "ślub 5 listopada 1827, Niemenczyn"
     }
    ]
   },
