@@ -534,7 +534,9 @@ def map_js():
         for kto, pid, opis, *r in x["e"]:
             pok = PARY[pid]["pokolenie"]
             gen = r[0] if r else str(int(pok)) if pok == int(pok) else "r"
-            osoby.append([kto, url(pid), side.get(pid) or "his", gen, opis])
+            ona = PARY[pid]["ona"]  # w parze głównej wpis samej żony należy do jej linii
+            linia = side.get(pid) or ("her" if kto == f'{ona["imie"]} {ona["nazwisko"]}' else "his")
+            osoby.append([kto, url(pid), linia, gen, opis])
         x["e"] = osoby
     m["linie"] = LINIE
     bm = (SRC / "dane" / "podklad.json").read_text(encoding="utf-8").strip()
