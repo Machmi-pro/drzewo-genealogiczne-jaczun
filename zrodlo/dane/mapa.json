@@ -73,6 +73,16 @@
      "Michał Jaczun",
      "michal-i-rozalia",
      "chrzest 13 października 1827"
+    ],
+    [
+     "Antoni Jaczun",
+     "antoni-i-rozalia",
+     "chrzest 22 maja 1800"
+    ],
+    [
+     "Rozalia Jaczun z d. Jackiewicz",
+     "antoni-i-rozalia",
+     "pochowana 22 maja 1846, cmentarz parafialny"
     ]
    ]
   },
@@ -92,6 +102,25 @@
      "Antoni Stefanowicz",
      "antoni-i-antonina",
      "mieszkał w 1886, zmarł 28 kwietnia 1913"
+    ]
+   ]
+  },
+  {
+   "id": "gowsztany",
+   "n": "Gowsztany",
+   "kod": "9G67VCCJ+WW",
+   "ls": "l",
+   "s": "parafia Niemenczyn, dziś najpewniej Gaukštonys",
+   "e": [
+    [
+     "Antoni Jaczun",
+     "antoni-i-rozalia",
+     "urodzony 20 maja 1800"
+    ],
+    [
+     "Antoni Jaczun i Marianna Pietrowicz",
+     "antoni-i-marianna",
+     "mieszkali w 1800"
     ]
    ]
   }
