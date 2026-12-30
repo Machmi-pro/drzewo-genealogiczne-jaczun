@@ -151,6 +151,16 @@
     "Pracowitych Antoniego i Maryany z Piatowiczów [?] Jaczunow ślubnych małżonków syna z pracowitych Mateusza i Maryany z Ławińskich Jackiewiczów ślubnych małżonków córką przez słowo czas teraźnieyszy oznaczaiące związkiem małżeńskim powiązał i w obliczu Kościoła uroczyście pobłogosławił przy świadkach wiary godnych mianowicie na ten cel użytych pracowici Wincenty Ingielewicz, Jerzy Trypucki."
    ],
    "uwaga": "Data w akcie jest według kalendarza juliańskiego (starego stylu). „Pracowity” to dawne określenie chłopa. Niepewne są nazwiska wikariusza (Hedyk) i matki Antoniego: skan dopuszcza też Piałowicz, a Geneteka podaje Piatowicz."
+  },
+  "antoni-i-justyna-1846": {
+   "jezyk": "polski",
+   "oryginal": [
+    "Jaczunow. № 38. [Data zaślubienia:] 26.",
+    "Roku Pańskiego Tysiącznego Osmsetnego czterdziestego szóstego Miesiąca Listopada dwudziestego szóstego dnia w Kościele Parafialnym Rzymsko-Katolickim Niemenczyńskim X. Felix Ratowtt [?] Wikary tegoż Kościoła po wyszłych trzech zapowiedziach 1. dziesiątego 2. siedemnastego trzeciej zaś dwudziestego czwartego w M-cu Listopadzie w przytomności ludu na nabożeństwo zgromadzonego.",
+    "Pracowitych Antoniego Jaczuna wdowca lat czterdziestu z Justyną Zagorską Panną lat 28 oboich ze wsi Pilakoln [?] Parafian tegoż Kościoła po ścisłym obu stron na piśmie uczynionym o przeszkodach do małżeństwa examinie i po nieodkryciu z nich żadnej niemniej po oświadczeniu przez nowożeńców na takowy związek wzajemnego zgodzenia się znakami zewnętrznemi wyrażonego.",
+    "Pracowitych Antoniego i Maryanny z Pietrowiczow [?] Jaczunow ślubnych małżonkow syna z pracowitych Macieja i Wiktoryi z Baruwiczow [?] Zagorskich ślubnych małżonkow córką przez słowa czas teraźniejszy oznaczające związkiem małżeńskim połączył i ich uroczyście w obliczu Kościoła pobłogosławił przy wiary godnych świadkach na ten cel mianowicie użytych pracowitych Wincentego Ingielewicza [?], Dominika Gasperowicza [?], Antoniego Ingielewicza [?] i w przytomności wielu innych zgromadzonych."
+   ],
+   "uwaga": "Data w akcie jest według kalendarza juliańskiego (starego stylu). „Pracowity” to dawne określenie chłopa. Pismo jest trudne: nazwiska panieńskie obu matek, nazwiska księdza i świadków oraz końcówka nazwy wsi są odczytane niepewnie."
   }
  },
  "pary": [
@@ -749,12 +759,16 @@
       "5 listopada 1827, Niemenczyn"
      ],
      [
+      "Drugi ślub",
+      "8 grudnia 1846, Niemenczyn, z Justyną Zagórską"
+     ],
+     [
       "Miejsce urodzenia dzieci",
       "Pilakolnie / Pilekolnie (1821–1827)"
      ]
     ],
     "ur": "ok. 1802",
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (25 lat)."
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu z 1827 (25 lat). W akcie z 1846 podano wiek 40 lat, co dawałoby rok ok. 1806."
    },
    "ona": {
     "imie": "Rozalia",
@@ -775,13 +789,17 @@
      [
       "Nazwisko po mężu",
       "Jaczun"
+     ],
+     [
+      "Zmarła",
+      "najpewniej przed grudniem 1846"
      ]
     ],
     "ojciec": "Mateusz Jackiewicz",
     "matka": "Marianna z d. Ławińska",
     "rodzice": "mateusz-i-marianna",
     "ur": "ok. 1800",
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (27 lat)."
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (27 lat). W grudniu 1846 Antoni ożenił się ponownie jako wdowiec."
    },
    "dzieci": [
     {
@@ -825,6 +843,43 @@
            "podpis": "Cała karta księgi ślubów, akty nr 37–42",
            "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 37/1827. FamilySearch",
            "url": "https://www.familysearch.org/42c7886e-bd5c-4a93-b60e-ba3a4552e0d8"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Drugi ślub Antoniego",
+     "lata": "8 grudnia 1846",
+     "historie": [
+      {
+       "tytul": "Akt ślubu Antoniego i Justyny",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/antoni-i-justyna-akt-slubu-1846.jpg",
+          "podpis": "Akt ślubu Antoniego i Justyny, w języku polskim",
+          "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 38/1846. ePaveldas",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Antoni, już jako wdowiec, ożenił się 8 grudnia 1846 roku (26 listopada starego stylu) w Niemenczynie z Justyną Zagórską, panną. W akcie wpisano mu 40 lat, a jej 28. Oboje mieszkali w Pilakolniach. Rodzicami Justyny byli Maciej i Wiktoria Zagórscy."
+        },
+        {
+         "akapit": "To najpewniej ten sam Antoni, który w 1827 roku poślubił Rozalię: zgadzają się imiona rodziców, Antoni i Marianna, oraz wieś, z której pochodziła Rozalia. Nie zgadza się dokładnie wiek, a nazwisko panieńskie matki wygląda tu na Pietrowicz, nie Piatowicz."
+        },
+        {
+         "akt": "antoni-i-justyna-1846"
+        },
+        {
+         "galeria": [
+          {
+           "plik": "skany/antoni-i-justyna-akt-slubu-1846-strona.jpg",
+           "podpis": "Cała karta księgi ślubów, akty nr 36–39 z 1846 i 1–2 z 1847",
+           "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 38/1846. ePaveldas"
           }
          ]
         }
@@ -1356,7 +1411,7 @@
       "Jaczun"
      ]
     ],
-    "uwaga": "Nazwisko panieńskie według Geneteki. W akcie ślubu syna można je czytać także jako Piałowicz."
+    "uwaga": "Nazwisko panieńskie według Geneteki. W akcie ślubu syna z 1827 można je czytać także jako Piałowicz, a w akcie z 1846 wygląda na Pietrowicz."
    },
    "dzieci": [
     {
@@ -1391,7 +1446,7 @@
     {
      "imie": "Antoni",
      "strona": "antoni-i-rozalia",
-     "opis": "ślub 5 listopada 1827, Niemenczyn"
+     "opis": "śluby 5 listopada 1827 z Rozalią Jackiewicz i 8 grudnia 1846 z Justyną Zagórską, Niemenczyn"
     }
    ]
   },
