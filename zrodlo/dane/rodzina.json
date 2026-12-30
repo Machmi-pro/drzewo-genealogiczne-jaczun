@@ -125,6 +125,22 @@
     "syna włościan Onufrego i Anny urodzonej Bebko Stefanowiczów, prawowitych małżonków, z córką włościan Jerzego i Franciszki urodzonej Kozłowskiej Wojtkiewiczów, prawowitych małżonków, połączył związkiem małżeńskim i uroczyście wobec Kościoła pobłogosławił w obecności wiarygodnych świadków: Antoniego Walentynowicza, Jakuba Wojtkiewicza, Kazimierza Szymańca [?] i wielu innych przy tym obecnych."
    ],
    "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu). Polskie formy nazw miejscowości („изъ Скляришекъ”, „изъ Ваканцъ”) są odtworzone z rosyjskiego zapisu. Nazwisko świadka Kazimierza jest niepewne."
+  },
+  "antoni-1913": {
+   "jezyk": "rosyjski",
+   "oryginal": [
+    "Стефановичъ. № 37. [Число смерти:] 15. [Лѣта отъ роду:] 49.",
+    "Тысяча девятьсотъ тринадцатаго года Апрѣля пятнадцатаго дня въ Скляришкахъ умеръ кр. Неменчинской волости Антоній Онуфріевъ Стефановичъ отъ катара желудка бывъ пріобщенъ Св. таинъ.",
+    "Кр. Неменчинской волости оставшейся вдовою Антонины изъ Войткевичей мужъ, жилъ 49 лѣтъ, сего прихода, оставилъ сыновей Болеслава, Альфонса и Казимира и дочерей Элеонору и Алину.",
+    "Тѣло его въ узаконенное время Кс. Эдуардъ Докурно похоронилъ на приходскомъ кладбищѣ."
+   ],
+   "przeklad": [
+    "Stefanowicz. Nr 37. [Dzień śmierci:] 15. [Wiek:] 49.",
+    "Tysiąc dziewięćset trzynastego roku, piętnastego dnia kwietnia, w Sklaryszkach zmarł włościanin gminy niemenczyńskiej Antoni, syn Onufrego, Stefanowicz, na katar żołądka, przyjąwszy Święte Sakramenty.",
+    "Włościanin gminy niemenczyńskiej, mąż pozostałej wdową Antoniny z Wojtkiewiczów, żył 49 lat, z tejże parafii, pozostawił synów Bolesława, Alfonsa i Kazimierza oraz córki Eleonorę i Alinę.",
+    "Ciało jego w przepisanym czasie ks. Edward Dokurno pochował na cmentarzu parafialnym."
+   ],
+   "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu), w XX wieku o 13 dni wcześniejsze. „Katar żołądka” to dawna nazwa nieżytu (zapalenia) żołądka."
   }
  },
  "pary": [
@@ -877,10 +893,17 @@
      [
       "W akcie z 1886",
       "żołnierz rezerwy, z włościan"
+     ],
+     [
+      "Pochowany",
+      "cmentarz parafialny w Niemenczynie"
      ]
     ],
     "ur": "1860",
-    "uwaga": "Rok urodzenia według indeksu Geneteki (Niemenczyn, akt nr 176/1860), bez wglądu w skan."
+    "uwaga": "Rok urodzenia według indeksu Geneteki (Niemenczyn, akt nr 176/1860), bez wglądu w skan. W akcie zgonu podano wiek 49 lat, co dawałoby rok ok. 1864. Data śmierci w akcie: 15 kwietnia starego stylu.",
+    "zm": "1913",
+    "zm_data": "28 kwietnia 1913",
+    "zm_miejsce": "Sklaryszki"
    },
    "ona": {
     "imie": "Antonina",
@@ -945,8 +968,8 @@
      "opis": "ur. 1899 (akt nr 208), zm. 1901 (akt nr 133)"
     },
     {
-     "imie": "Kazimierz (?)",
-     "opis": "ur. 1902 (akt nr 97); w indeksie matka Apolonia, do sprawdzenia"
+     "imie": "Kazimierz",
+     "opis": "ur. 1902 (akt nr 97)"
     },
     {
      "imie": "Alina",
@@ -1014,6 +1037,45 @@
        ]
       }
      ]
+    },
+    {
+     "tytul": "Śmierć",
+     "lata": "28 kwietnia 1913",
+     "historie": [
+      {
+       "tytul": "Akt zgonu Antoniego",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/antoni-akt-zgonu-1913.jpg",
+          "podpis": "Akt zgonu Antoniego, w języku rosyjskim",
+          "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt zgonu nr 37/1913. ePaveldas",
+          "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-35/original/0024-5D4BBA0BC40C4BC3D91984E578168479.jpg",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Antoni zmarł 28 kwietnia 1913 roku (15 kwietnia starego stylu) w Sklaryszkach, na katar żołądka. Pochował go na cmentarzu parafialnym ks. Edward Dokurno, ten sam, który sześć lat wcześniej ochrzcił jego córkę Alinę."
+        },
+        {
+         "akapit": "Pozostawił żonę Antoninę, synów Bolesława, Alfonsa i Kazimierza oraz córki Eleonorę i Alinę, która miała wtedy sześć lat. Akt nie wymienia Franciszki."
+        },
+        {
+         "akt": "antoni-1913"
+        },
+        {
+         "galeria": [
+          {
+           "plik": "skany/antoni-akt-zgonu-1913-strona.jpg",
+           "podpis": "Cała karta księgi zgonów, akty nr 34–41",
+           "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt zgonu nr 37/1913. ePaveldas",
+           "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-35/original/0024-5D4BBA0BC40C4BC3D91984E578168479.jpg"
+          }
+         ]
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -1068,7 +1130,7 @@
     {
      "imie": "Antoni",
      "strona": "antoni-i-antonina",
-     "opis": "ur. 1860 (akt nr 176)"
+     "opis": "ur. 1860 (akt nr 176), zm. 28 kwietnia 1913, Sklaryszki"
     },
     {
      "imie": "Urszula",
