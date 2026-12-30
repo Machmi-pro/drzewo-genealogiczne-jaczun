@@ -109,6 +109,22 @@
     "[Późniejsze dopiski po polsku:] Alina Stefanowiczówna poślubiła Jana Jaczuna w t[utejszym] k[ościele] 6 października 1931 r. [Inną ręką:] 17 VI 1946."
    ],
    "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu), w XX wieku o 13 dni wcześniejsze. Polska forma nazwy miejscowości („въ Скляришкахъ”) jest odtworzona z rosyjskiego zapisu. Data „17/VI 46” jest powtórzona także po lewej stronie wpisu, w poprzek kolumn."
+  },
+  "antoni-i-antonina-1886": {
+   "jezyk": "rosyjski",
+   "oryginal": [
+    "Стефановичей. № 72. [Число вѣнчанія:] 9.",
+    "Тысяча восемьсотъ восемьдесятъ шестаго года Ноября 9 дня въ Неменчинскомъ Р. К. Приходскомъ Костелѣ Кс: Іосифъ Шишкевичъ Настоятель по троекратномъ оглашеніи изъ коихъ первое 26 Октября второе 1го и третье 2го сего Ноября предъ народомъ собравшимся на литургію сдѣланы.",
+    "Изъ Кр: Состоящаго въ Запасѣ арміи Антонія Стефановича юношу изъ Скляришекъ 26 лѣтъ, съ Кр: Антониною Войткевичевною дѣвицею 23 лѣтъ изъ Ваканцъ обоихъ сего прихода по сдѣланіи предварительно строгаго съ обѣихъ сторонъ на письмѣ изъясненнаго изслѣдованія о препятствіяхъ къ бракосочетанію и по неоткрытіи никакихъ а равно по изъявленному отъ обѣихъ лицъ взаимному согласію внѣшними знаками обнаруженному.",
+    "Кр: Онуфрія и Анны урожд: Бебковны Стефановичей зак: супр. сына съ дочерью Кр. Юрія и Францишки урожд: Козловскихъ Войткевичей зак: супр: бракомъ сочеталъ и въ лицѣ Костела торжественно поблагословилъ въ присутствіи вѣры достойныхъ свидѣтелей: Антонія Валентыновича, Якова Войткевича, Казиміра Шиманца [?] и многихъ другихъ при томъ находившихся."
+   ],
+   "przeklad": [
+    "Stefanowiczowie. Nr 72. [Dzień ślubu:] 9.",
+    "Tysiąc osiemset osiemdziesiątego szóstego roku, 9 dnia listopada, w niemenczyńskim rzymskokatolickim kościele parafialnym ks. Józef Szyszkiewicz, proboszcz, po trzykrotnych zapowiedziach, z których pierwsza 26 października, druga 1 i trzecia 2 listopada bieżącego roku wygłoszone zostały wobec ludu zebranego na liturgii,",
+    "z włościan: będącego w rezerwie armii Antoniego Stefanowicza, kawalera, ze Sklaryszek, lat 26, z włościanką Antoniną Wojtkiewiczówną, panną, lat 23, z Wakańców, oboje z tejże parafii, po uprzednim ścisłym, spisanym badaniu obu stron co do przeszkód do zawarcia małżeństwa i niewykryciu żadnych, a także po wyrażeniu przez oboje wzajemnej zgody, okazanej zewnętrznymi znakami,",
+    "syna włościan Onufrego i Anny urodzonej Bebko Stefanowiczów, prawowitych małżonków, z córką włościan Jerzego i Franciszki urodzonej Kozłowskiej Wojtkiewiczów, prawowitych małżonków, połączył związkiem małżeńskim i uroczyście wobec Kościoła pobłogosławił w obecności wiarygodnych świadków: Antoniego Walentynowicza, Jakuba Wojtkiewicza, Kazimierza Szymańca [?] i wielu innych przy tym obecnych."
+   ],
+   "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu). Polskie formy nazw miejscowości („изъ Скляришекъ”, „изъ Ваканцъ”) są odtworzone z rosyjskiego zapisu. Nazwisko świadka Kazimierza jest niepewne."
   }
  },
  "pary": [
@@ -998,7 +1014,15 @@
     "fakty": [
      [
       "Ślub",
-      "1886, Niemenczyn"
+      "21 listopada 1886, Niemenczyn"
+     ],
+     [
+      "Mieszkał",
+      "Sklaryszki (1886)"
+     ],
+     [
+      "W akcie z 1886",
+      "żołnierz rezerwy, z włościan"
      ]
     ],
     "ur": "1860",
@@ -1013,7 +1037,11 @@
     "fakty": [
      [
       "Ślub",
-      "1886, Niemenczyn"
+      "21 listopada 1886, Niemenczyn"
+     ],
+     [
+      "Mieszkała",
+      "Wakańce (1886)"
      ],
      [
       "Miejsce urodzenia córki",
@@ -1075,20 +1103,38 @@
    "tresc": [
     {
      "tytul": "Ślub",
-     "lata": "1886",
+     "lata": "21 listopada 1886",
      "historie": [
       {
-       "tytul": "Wpis o ślubie w Genetece",
+       "tytul": "Akt ślubu Antoniego i Antoniny",
        "elementy": [
         {
-         "akapit": "Antoni i Antonina pobrali się w parafii Niemenczyn w 1886 roku. Rodzicami Antoniego byli Onufry i Anna z d. Bebko (nazwisko w indeksie ze znakiem zapytania), a rodzicami Antoniny Jerzy i Franciszka z d. Kozłowska. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+         "zdjecie": {
+          "plik": "skany/antoni-i-antonina-akt-slubu-1886.jpg",
+          "podpis": "Akt ślubu Antoniego i Antoniny, w języku rosyjskim",
+          "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 72/1886. ePaveldas",
+          "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-8/original/0040-B14E6C7B0BA4DA0DF33D2A78B00043CA.jpg",
+          "szeroko": true
+         }
         },
         {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 72/1886",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
+         "akapit": "Antoni i Antonina pobrali się w kościele w Niemenczynie 21 listopada 1886 roku (9 listopada starego stylu). Antoni miał 26 lat, był żołnierzem rezerwy i pochodził ze Sklaryszek, gdzie później urodziła się ich córka Alina. Antonina pochodziła z Wakańców, w akcie wpisano jej 23 lata. Ślubu udzielił proboszcz, ks. Józef Szyszkiewicz."
+        },
+        {
+         "akapit": "Świadkami byli Antoni Walentynowicz, Jakub Wojtkiewicz i Kazimierz Szymaniec (nazwisko niepewne)."
+        },
+        {
+         "akt": "antoni-i-antonina-1886"
+        },
+        {
+         "galeria": [
+          {
+           "plik": "skany/antoni-i-antonina-akt-slubu-1886-strona.jpg",
+           "podpis": "Cała karta księgi ślubów, akty nr 70–73",
+           "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 72/1886. ePaveldas",
+           "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-8/original/0040-B14E6C7B0BA4DA0DF33D2A78B00043CA.jpg"
+          }
+         ]
         }
        ]
       }
@@ -1157,7 +1203,7 @@
       "Stefanowicz"
      ]
     ],
-    "uwaga": "Nazwisko panieńskie w indeksie Geneteki: Bebko (1866, 1871, 1886 ze znakiem zapytania) i Bobko (1860)."
+    "uwaga": "Nazwisko panieńskie w akcie ślubu syna z 1886: „урожд. Бебковны”, czyli Bebko. W indeksie Geneteki także Bobko (1860)."
    },
    "dzieci": [
     {
@@ -1195,13 +1241,13 @@
        "tytul": "Ślub syna Antoniego",
        "elementy": [
         {
-         "akapit": "Onufry i Anna są zapisani w Genetece jako rodzice Antoniego przy ślubie z 1886 roku. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+         "akapit": "Onufry i Anna są zapisani jako rodzice Antoniego w akcie ślubu z 1886 roku. Byli włościanami. Skan i pełny tekst aktu są na stronie Antoniego i Antoniny."
         },
         {
          "przypis": {
           "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 72/1886",
-          "url": "https://geneteka.genealodzy.pl/"
+          "tekst": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 72/1886. ePaveldas",
+          "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-8/original/0040-B14E6C7B0BA4DA0DF33D2A78B00043CA.jpg"
          }
         }
        ]
@@ -1315,13 +1361,13 @@
        "tytul": "Ślub córki Antoniny",
        "elementy": [
         {
-         "akapit": "Jerzy i Franciszka są zapisani w Genetece jako rodzice Antoniny przy ślubie z 1886 roku. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+         "akapit": "Jerzy i Franciszka są zapisani jako rodzice Antoniny w akcie ślubu z 1886 roku. Byli włościanami. Skan i pełny tekst aktu są na stronie Antoniego i Antoniny."
         },
         {
          "przypis": {
           "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 72/1886",
-          "url": "https://geneteka.genealodzy.pl/"
+          "tekst": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 72/1886. ePaveldas",
+          "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-8/original/0040-B14E6C7B0BA4DA0DF33D2A78B00043CA.jpg"
          }
         }
        ]
