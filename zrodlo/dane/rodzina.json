@@ -150,7 +150,7 @@
     "Pracowitych Antoniego Jaczuna młodzieńca lat dwadzieścia pięć z Rozalią Jackiewiczowną panną z Pilekolnia lat dwadzieścia siedm oboich tego Kościoła parafijan po ścisłym z obustron na piśmie uczynionym Examinie o przeszkodach do małżeństwa i po nieodkryciu żadney z nich, niemniey po oświadczeniu przez nowożeńców na takowy związek wzajemnego zgodzenia się znakami zewnętrznemi wyrażonego.",
     "Pracowitych Antoniego i Maryany z Piatowiczów [?] Jaczunow ślubnych małżonków syna z pracowitych Mateusza i Maryany z Ławińskich Jackiewiczów ślubnych małżonków córką przez słowo czas teraźnieyszy oznaczaiące związkiem małżeńskim powiązał i w obliczu Kościoła uroczyście pobłogosławił przy świadkach wiary godnych mianowicie na ten cel użytych pracowici Wincenty Ingielewicz, Jerzy Trypucki."
    ],
-   "uwaga": "Data w akcie jest według kalendarza juliańskiego (starego stylu). „Pracowity” to dawne określenie chłopa. Niepewne jest nazwisko matki Antoniego: skan dopuszcza też Piałowicz, a Geneteka podaje Piatowicz."
+   "uwaga": "Data w akcie jest według kalendarza juliańskiego (starego stylu). „Pracowity” to dawne określenie chłopa. Nazwisko matki Antoniego wygląda tu na Piatowicz albo Piałowicz (Geneteka: Piatowicz), ale w akcie chrztu Antoniego z 1800 jest wyraźnie Pietrowicz."
   },
   "antoni-i-justyna-1846": {
    "jezyk": "polski",
@@ -158,9 +158,9 @@
     "Jaczunow. № 38. [Data zaślubienia:] 26.",
     "Roku Pańskiego Tysiącznego Osmsetnego czterdziestego szóstego Miesiąca Listopada dwudziestego szóstego dnia w Kościele Parafialnym Rzymsko-Katolickim Niemenczyńskim X. Felix Ratowtt [?] Wikary tegoż Kościoła po wyszłych trzech zapowiedziach 1. dziesiątego 2. siedemnastego trzeciej zaś dwudziestego czwartego w M-cu Listopadzie w przytomności ludu na nabożeństwo zgromadzonego.",
     "Pracowitych Antoniego Jaczuna wdowca lat czterdziestu z Justyną Zagorską Panną lat 28 oboich ze wsi Pilakoln [?] Parafian tegoż Kościoła po ścisłym obu stron na piśmie uczynionym o przeszkodach do małżeństwa examinie i po nieodkryciu z nich żadnej niemniej po oświadczeniu przez nowożeńców na takowy związek wzajemnego zgodzenia się znakami zewnętrznemi wyrażonego.",
-    "Pracowitych Antoniego i Maryanny z Pietrowiczow [?] Jaczunow ślubnych małżonkow syna z pracowitych Macieja i Wiktoryi z Baruwiczow [?] Zagorskich ślubnych małżonkow córką przez słowa czas teraźniejszy oznaczające związkiem małżeńskim połączył i ich uroczyście w obliczu Kościoła pobłogosławił przy wiary godnych świadkach na ten cel mianowicie użytych pracowitych Wincentego Ingielewicza [?], Dominika Gasperowicza [?], Antoniego Ingielewicza [?] i w przytomności wielu innych zgromadzonych."
+    "Pracowitych Antoniego i Maryanny z Pietrowiczow Jaczunow ślubnych małżonkow syna z pracowitych Macieja i Wiktoryi z Baruwiczow [?] Zagorskich ślubnych małżonkow córką przez słowa czas teraźniejszy oznaczające związkiem małżeńskim połączył i ich uroczyście w obliczu Kościoła pobłogosławił przy wiary godnych świadkach na ten cel mianowicie użytych pracowitych Wincentego Ingielewicza [?], Dominika Gasperowicza [?], Antoniego Ingielewicza [?] i w przytomności wielu innych zgromadzonych."
    ],
-   "uwaga": "Data w akcie jest według kalendarza juliańskiego (starego stylu). „Pracowity” to dawne określenie chłopa. Pismo jest trudne: nazwiska panieńskie obu matek, nazwiska księdza i świadków oraz końcówka nazwy wsi są odczytane niepewnie."
+   "uwaga": "Data w akcie jest według kalendarza juliańskiego (starego stylu). „Pracowity” to dawne określenie chłopa. Pismo jest trudne: nazwisko panieńskie matki Justyny, nazwiska księdza i świadków oraz końcówka nazwy wsi są odczytane niepewnie."
   },
   "michal-1827": {
    "jezyk": "polski",
@@ -171,6 +171,28 @@
     "Trzymaiący do chrztu Marcin Stackiewicz [?] Szlach: z Maryanną Paszkiewiczową [?]."
    ],
    "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu). „Z o. SS.” znaczy: z olejami świętymi. „Szlach:” to skrót od „szlachcic”. Nazwiska chrzestnych są odczytane niepewnie."
+  },
+  "antoni-1800": {
+   "jezyk": "łaciński",
+   "oryginal": [
+    "[Nomina locorum:] Gowsztany.",
+    "Die 22 maij Ego Ioannes Budkiewicz Ordinis S. Patris Francisci Baptisavi Inf: Nomine Antonium Ioannem natum Die 20. praesentis Parentum Antonij Jaczun et Mariannae de domo Pietrowiczowna CCLL Patrini Andreas Jaczun de Szakaliszki [?] cum Anna Sokołowska de Gowsztany."
+   ],
+   "przeklad": [
+    "[Miejscowość:] Gowsztany.",
+    "Dnia 22 maja ja, Jan Budkiewicz z zakonu świętego ojca Franciszka, ochrzciłem niemowlę imieniem Antoni Jan, urodzone 20 dnia bieżącego miesiąca, z rodziców Antoniego Jaczuna i Marianny z domu Pietrowiczówny, prawowitych małżonków. Chrzestni: Andrzej Jaczun z Szakaliszek [?] z Anną Sokołowską z Gowsztan."
+   ],
+   "uwaga": "Skrót „CCLL” to „coniugum legitimorum”, czyli prawowitych małżonków. Wpis nie ma numeru. Daty podano tak, jak w księdze: nie wiadomo, czy w 1800 roku pisano je tam według nowego, czy starego stylu."
+  },
+  "rozalia-1846": {
+   "jezyk": "polski",
+   "oryginal": [
+    "Jaczunowa. № 126. [Data śmierci:] 8. [Lata od urodzenia:] 33.",
+    "Roku Pańskiego Tysiącznego Osmsetnego czterdziestego szóstego Miesiąca Maja ósmego dnia we wsi Pilakolniach umarła pracowita Rozalia z Jackiewiczow Jaczunowa z wrzodu niedawno spowiadała się i kommunikowała.",
+    "Pracowitego Antoniego Jaczuna pozostałego wdowca małżonka mająca od urodzenia mniej więcej lat trzydzieście trzy tego Kościoła Niemenczyńskiego Parafijanka zostawiła synów Michała i Ignacego, córki Karolinę, Justynę, Rozalią, Maryannę.",
+    "Której zwłoki przez Xa Józefa Zorewicza [?] Wikarego tegoż Kościoła Roku teraźniejszego Miesiąca Maja dziesiątego dnia zostały pogrzebione na mogiłach publicznych Parafijalnych."
+   ],
+   "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu). „Pracowita” to dawne określenie chłopki. Nazwisko wikariusza jest odczytane niepewnie."
   }
  },
  "pary": [
@@ -805,9 +827,13 @@
     "imie": "Antoni",
     "nazwisko": "Jaczun",
     "ojciec": "Antoni Jaczun",
-    "matka": "Marianna z d. Piatowicz",
+    "matka": "Marianna z d. Pietrowicz",
     "rodzice": "antoni-i-marianna",
     "fakty": [
+     [
+      "Chrzest",
+      "22 maja 1800, Niemenczyn, imiona Antoni Jan"
+     ],
      [
       "Ślub",
       "5 listopada 1827, Niemenczyn"
@@ -821,8 +847,10 @@
       "Pilakolnie / Pilekolnie (1821–1827)"
      ]
     ],
-    "ur": "ok. 1802",
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu z 1827 (25 lat). W akcie z 1846 podano wiek 40 lat, co dawałoby rok ok. 1806."
+    "ur": "1800",
+    "uwaga": "Akt chrztu najpewniej dotyczy tego Antoniego: zgadzają się imiona rodziców i nazwisko panieńskie matki. W aktach ślubu wpisano mu mniej lat: 25 w 1827 i 40 w 1846, choć miał 27 i 46.",
+    "ur_data": "20 maja 1800",
+    "ur_miejsce": "Gowsztany"
    },
    "ona": {
     "imie": "Rozalia",
@@ -845,15 +873,18 @@
       "Jaczun"
      ],
      [
-      "Zmarła",
-      "najpewniej przed grudniem 1846"
+      "Pochowana",
+      "22 maja 1846, cmentarz parafialny w Niemenczynie"
      ]
     ],
     "ojciec": "Mateusz Jackiewicz",
     "matka": "Marianna z d. Ławińska",
     "rodzice": "mateusz-i-marianna",
     "ur": "ok. 1800",
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (27 lat). W grudniu 1846 Antoni ożenił się ponownie jako wdowiec."
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (27 lat). Akt zgonu podaje „mniej więcej” 33 lata, co nie pasuje do ślubu w 1827 roku. Data śmierci w akcie: 8 maja starego stylu.",
+    "zm": "1846",
+    "zm_data": "20 maja 1846",
+    "zm_miejsce": "Pilakolnie"
    },
    "dzieci": [
     {
@@ -862,6 +893,42 @@
     }
    ],
    "tresc": [
+    {
+     "tytul": "Dzieciństwo",
+     "lata": "1800",
+     "historie": [
+      {
+       "tytul": "Akt chrztu Antoniego",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/antoni-akt-chrztu-1800.jpg",
+          "podpis": "Akt chrztu Antoniego, w języku łacińskim",
+          "zrodlo": "Parafia rzymskokatolicka Niemenczyn, księga chrztów, 22 maja 1800. FamilySearch",
+          "url": "https://www.familysearch.org/aa7939eb-353e-4e9b-a5c2-96a4c744eadc",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Antoni urodził się 20 maja 1800 roku w Gowsztanach w parafii Niemenczyn, dziś najpewniej Gaukštonys. Dwa dni później ochrzcił go franciszkanin, o. Jan Budkiewicz, i nadał mu imiona Antoni Jan. Rodzicami byli Antoni Jaczun i Marianna z domu Pietrowicz. Chrzestnymi zostali Andrzej Jaczun z Szakaliszek (nazwa niepewna) i Anna Sokołowska z Gowsztan."
+        },
+        {
+         "akt": "antoni-1800"
+        },
+        {
+         "galeria": [
+          {
+           "plik": "skany/antoni-akt-chrztu-1800-strona.jpg",
+           "podpis": "Cała karta księgi chrztów, maj–lipiec 1800",
+           "zrodlo": "Parafia rzymskokatolicka Niemenczyn, księga chrztów, 22 maja 1800. FamilySearch",
+           "url": "https://www.familysearch.org/aa7939eb-353e-4e9b-a5c2-96a4c744eadc"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
     {
      "tytul": "Ślub",
      "lata": "5 listopada 1827",
@@ -879,7 +946,7 @@
          }
         },
         {
-         "akapit": "Antoni i Rozalia pobrali się w kościele w Niemenczynie 5 listopada 1827 roku (24 października starego stylu). Antoni miał 25 lat i był kawalerem, Rozalia miała 27 lat, była panną i pochodziła z Pilekolni. Oboje byli chłopami. Ślubu udzielił wikariusz, ks. Maciej Hedyk."
+         "akapit": "Antoni i Rozalia pobrali się w kościele w Niemenczynie 5 listopada 1827 roku (24 października starego stylu). Antoni miał 27 lat (w akcie wpisano 25) i był kawalerem, Rozalia według aktu też miała 27 lat, była panną i pochodziła z Pilekolni. Oboje byli chłopami. Ślubu udzielił wikariusz, ks. Maciej Hedyk."
         },
         {
          "akapit": "Świadkami byli Wincenty Ingielewicz i Jerzy Trypucki."
@@ -897,6 +964,45 @@
            "podpis": "Cała karta księgi ślubów, akty nr 37–42",
            "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 37/1827. FamilySearch",
            "url": "https://www.familysearch.org/42c7886e-bd5c-4a93-b60e-ba3a4552e0d8"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Śmierć Rozalii",
+     "lata": "20 maja 1846",
+     "historie": [
+      {
+       "tytul": "Akt zgonu Rozalii",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/rozalia-akt-zgonu-1846.jpg",
+          "podpis": "Akt zgonu Rozalii, w języku polskim",
+          "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt zgonu nr 126/1846. ePaveldas",
+          "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-28/original/0023-A494F416860F1E074E883DCD4FF59C5C.jpg",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Rozalia zmarła 20 maja 1846 roku (8 maja starego stylu) w Pilakolniach, „z wrzodu”. Pochowano ją dwa dni później na cmentarzu parafialnym. W akcie wpisano jej „mniej więcej” 33 lata, ale według aktu ślubu miała około 46."
+        },
+        {
+         "akapit": "Pozostawiła męża Antoniego, synów Michała i Ignacego oraz córki Karolinę, Justynę, Rozalię i Mariannę. Wymieniono tylko jedną Karolinę, więc druga najpewniej już nie żyła. Akt nie wymienia Jana, którego Geneteka podaje jako syna Antoniego i Rozalii przy ślubach z 1862 i 1867 roku."
+        },
+        {
+         "akt": "rozalia-1846"
+        },
+        {
+         "galeria": [
+          {
+           "plik": "skany/rozalia-akt-zgonu-1846-strona.jpg",
+           "podpis": "Cała karta księgi zgonów, akty nr 114–126",
+           "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt zgonu nr 126/1846. ePaveldas",
+           "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-28/original/0023-A494F416860F1E074E883DCD4FF59C5C.jpg"
           }
          ]
         }
@@ -924,7 +1030,7 @@
          "akapit": "Antoni, już jako wdowiec, ożenił się 8 grudnia 1846 roku (26 listopada starego stylu) w Niemenczynie z Justyną Zagórską, panną. W akcie wpisano mu 40 lat, a jej 28. Oboje mieszkali w Pilakolniach. Rodzicami Justyny byli Maciej i Wiktoria Zagórscy."
         },
         {
-         "akapit": "To najpewniej ten sam Antoni, który w 1827 roku poślubił Rozalię: zgadzają się imiona rodziców, Antoni i Marianna, oraz wieś, z której pochodziła Rozalia. Nie zgadza się dokładnie wiek, a nazwisko panieńskie matki wygląda tu na Pietrowicz, nie Piatowicz."
+         "akapit": "To najpewniej ten sam Antoni, który w 1827 roku poślubił Rozalię. Rozalia zmarła pół roku wcześniej, zgadzają się imiona jego rodziców, nazwisko panieńskie matki (Pietrowicz) i wieś. Miał wtedy 46 lat, a nie 40."
         },
         {
          "akt": "antoni-i-justyna-1846"
@@ -987,7 +1093,7 @@
     },
     {
      "imie": "Karolina",
-     "opis": "ur. 1822, Pilakolnie; ślub 1851 z Józefem Czajkowskim (akt nr 16), jej albo starszej Karoliny"
+     "opis": "ur. 1822, Pilakolnie; jedna z Karolin żyła w 1846 i w 1851 wyszła za Józefa Czajkowskiego (akt nr 16)"
     },
     {
      "imie": "Michał",
@@ -999,8 +1105,20 @@
      "opis": "ślub 1859 z Andrzejem Sinkiewiczem (akt nr 9)"
     },
     {
+     "imie": "Ignacy",
+     "opis": "w akcie zgonu matki z 1846"
+    },
+    {
+     "imie": "Rozalia",
+     "opis": "w akcie zgonu matki z 1846"
+    },
+    {
+     "imie": "Marianna",
+     "opis": "w akcie zgonu matki z 1846"
+    },
+    {
      "imie": "Jan",
-     "opis": "śluby 1862 z Michaliną Gasperowicz (akt nr 52) i 1867 z Marianną Weryk (akt nr 25); być może dwaj synowie o tym imieniu"
+     "opis": "śluby 1862 z Michaliną Gasperowicz (akt nr 52) i 1867 z Marianną Weryk (akt nr 25); być może dwaj synowie o tym imieniu; nie ma go w akcie zgonu Rozalii"
     }
    ]
   },
@@ -1471,18 +1589,28 @@
    "pokolenie": 5,
    "on": {
     "imie": "Antoni",
-    "nazwisko": "Jaczun"
+    "nazwisko": "Jaczun",
+    "fakty": [
+     [
+      "Mieszkał",
+      "Gowsztany (1800)"
+     ]
+    ]
    },
    "ona": {
     "imie": "Marianna",
-    "nazwisko": "Piatowicz",
+    "nazwisko": "Pietrowicz",
     "fakty": [
+     [
+      "Mieszkała",
+      "Gowsztany (1800)"
+     ],
      [
       "Nazwisko po mężu",
       "Jaczun"
      ]
     ],
-    "uwaga": "Nazwisko panieńskie według Geneteki. W akcie ślubu syna z 1827 można je czytać także jako Piałowicz, a w akcie z 1846 wygląda na Pietrowicz."
+    "uwaga": "Nazwisko panieńskie według aktu chrztu syna z 1800 i aktu jego drugiego ślubu z 1846. W akcie ślubu z 1827 wygląda na Piatowicz albo Piałowicz."
    },
    "dzieci": [
     {
@@ -1493,8 +1621,23 @@
    "tresc": [
     {
      "tytul": "W aktach",
-     "lata": "1827",
+     "lata": "1800–1827",
      "historie": [
+      {
+       "tytul": "Chrzest syna Antoniego",
+       "elementy": [
+        {
+         "akapit": "Antoni i Marianna są zapisani jako rodzice Antoniego w jego akcie chrztu z 1800 roku. Mieszkali w Gowsztanach. Skan i pełny tekst aktu są na stronie Antoniego i Rozalii."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Parafia rzymskokatolicka Niemenczyn, księga chrztów, 22 maja 1800. FamilySearch",
+          "url": "https://www.familysearch.org/aa7939eb-353e-4e9b-a5c2-96a4c744eadc"
+         }
+        }
+       ]
+      },
       {
        "tytul": "Ślub syna Antoniego",
        "elementy": [
@@ -1517,7 +1660,7 @@
     {
      "imie": "Antoni",
      "strona": "antoni-i-rozalia",
-     "opis": "śluby 5 listopada 1827 z Rozalią Jackiewicz i 8 grudnia 1846 z Justyną Zagórską, Niemenczyn"
+     "opis": "ur. 20 maja 1800, Gowsztany; śluby 5 listopada 1827 z Rozalią Jackiewicz i 8 grudnia 1846 z Justyną Zagórską, Niemenczyn"
     }
    ]
   },
