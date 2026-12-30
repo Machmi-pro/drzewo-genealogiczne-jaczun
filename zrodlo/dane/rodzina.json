@@ -451,27 +451,6 @@
        ]
       }
      ]
-    },
-    {
-     "tytul": "Pozostałe dzieci",
-     "lata": "1900–1907",
-     "historie": [
-      {
-       "tytul": "Wpisy w Genetece",
-       "elementy": [
-        {
-         "akapit": "Geneteka podaje czworo młodszych dzieci Jerzego i Joanny, wszystkie z parafii Niemenczyn: Kazimierę, Benedykta, Honoratę i Jerzego. W 1907 roku zapisano zgon Jerzego, syna Jerzego i Joanny, najpewniej tego urodzonego dwa lata wcześniej."
-        },
-        {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenia 285/1900, 329/1902, 41/1904, 232/1905, zgon 196/1907",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
-        }
-       ]
-      }
-     ]
     }
    ],
    "lista_dzieci": [
@@ -591,27 +570,6 @@
      ]
     },
     {
-     "tytul": "Dzieci w aktach",
-     "lata": "1860–1876",
-     "historie": [
-      {
-       "tytul": "Wpisy w Genetece",
-       "elementy": [
-        {
-         "akapit": "Geneteka podaje ośmioro dzieci Michała i Rozalii, wszystkie z parafii Niemenczyn. Adolf i Konstanty mają kolejne numery aktów z 1864 roku, więc byli najpewniej bliźniakami. W 1876 roku zapisano zgon Rozalii, córki Michała i Rozalii, najpewniej tej urodzonej w 1862."
-        },
-        {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenia 189/1860, 51/1862, 58/1864, 59/1864, 84/1866, 307/1868, 142/1871, 28/1874, zgon 62/1876",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
      "tytul": "W aktach",
      "lata": "1896",
      "historie": [
@@ -683,7 +641,7 @@
     "fakty": [
      [
       "Ślub",
-      "1864, Niemenczyn"
+      "1864, Niemenczyn (akt nr 51, Geneteka)"
      ]
     ],
     "uwaga": "Urodzenie z 1818 roku najpewniej dotyczy tego Mateusza: zgadzają się imiona rodziców i Żukańce, skąd pochodziła jego córka Joanna. Wpis nie podaje nazwiska panieńskiego matki."
@@ -694,7 +652,7 @@
     "fakty": [
      [
       "Ślub",
-      "1864, Niemenczyn"
+      "1864, Niemenczyn (akt nr 51, Geneteka)"
      ],
      [
       "Nazwisko po mężu",
@@ -712,69 +670,6 @@
     }
    ],
    "tresc": [
-    {
-     "tytul": "Ślub",
-     "lata": "1864",
-     "historie": [
-      {
-       "tytul": "Wpis o ślubie w Genetece",
-       "elementy": [
-        {
-         "akapit": "Mateusz i Konstancja pobrali się w parafii Niemenczyn w 1864 roku. Rodzicami Mateusza byli Szymon i Marianna z d. Marcinkiewicz, a rodzicami Konstancji Antoni i Rozalia z d. Jankowska. Jeśli Mateusz to chłopiec urodzony w Żukańcach w 1818 roku, w dniu ślubu miał około 46 lat. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
-        },
-        {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenie Mateusz 1818 (bez numeru aktu), ślub 51/1864",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "tytul": "Dzieci w aktach",
-     "lata": "1865–1895",
-     "historie": [
-      {
-       "tytul": "Wpisy w Genetece",
-       "elementy": [
-        {
-         "akapit": "Geneteka podaje urodzenia dwojga dzieci: Jana i Joanny. Przy Janie matkę zapisano jako Katarzynę Walentynowicz, najpewniej przez pomyłkę zamiast Konstancji. Trzecie dziecko, Mariannę, znamy tylko z wpisu o zgonie z 1895 roku. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
-        },
-        {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenia 179/1865, 89/1870, zgon 183/1895",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "tytul": "Niepewne wpisy",
-     "lata": "1895–1897",
-     "historie": [
-      {
-       "tytul": "Zgony Mateusza i Jana",
-       "elementy": [
-        {
-         "akapit": "W 1895 roku zapisano w Niemenczynie zgon Mateusza Mieszkuńca, bez imion rodziców. Mógł to być mąż Konstancji, ale indeks tego nie potwierdza. W 1897 roku zapisano zgon Jana, syna Mateusza, bez imienia matki. Mógł to być Jan urodzony w 1865 roku. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
-        },
-        {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: zgony 200/1895, 54/1897",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
-        }
-       ]
-      }
-     ]
-    },
     {
      "tytul": "W aktach",
      "lata": "1896",
@@ -800,7 +695,7 @@
    "lista_dzieci": [
     {
      "imie": "Jan",
-     "opis": "ur. 1865 (akt nr 179, Niemenczyn)"
+     "opis": "ur. 1865 (akt nr 179, Niemenczyn); być może zm. 1897 (akt nr 54)"
     },
     {
      "imie": "Joanna",
@@ -825,7 +720,7 @@
     "fakty": [
      [
       "Ślub",
-      "1827, Niemenczyn"
+      "1827, Niemenczyn (akt nr 37, Geneteka)"
      ],
      [
       "Miejsce urodzenia dzieci",
@@ -839,7 +734,7 @@
     "fakty": [
      [
       "Ślub",
-      "1827, Niemenczyn"
+      "1827, Niemenczyn (akt nr 37, Geneteka)"
      ],
      [
       "Miejsce urodzenia dzieci",
@@ -861,54 +756,6 @@
     }
    ],
    "tresc": [
-    {
-     "tytul": "Ślub",
-     "lata": "1827",
-     "historie": [
-      {
-       "tytul": "Wpis o ślubie w Genetece",
-       "elementy": [
-        {
-         "akapit": "Antoni i Rozalia pobrali się w parafii Niemenczyn w 1827 roku. Rodzicami Antoniego byli Antoni i Marianna z d. Piatowicz, a rodzicami Rozalii Mateusz i Marianna z d. Ławińska. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
-        },
-        {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 37/1827",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "tytul": "Dzieci w aktach",
-     "lata": "1821–1867",
-     "historie": [
-      {
-       "tytul": "Wpisy w Genetece",
-       "elementy": [
-        {
-         "akapit": "Geneteka podaje trzy urodzenia dzieci Antoniego i Rozalii: Karoliny w 1821, Karoliny w 1822 i Michała w 1827 roku. Miejscowość zapisano jako Pilakolnie i Pilekolnie. Urodzenia z lat 1829–1859 nie są w Genetece zindeksowane dla tej parafii, a Justynę i Jana znamy tylko z ich ślubów."
-        },
-        {
-         "akapit": "Obie Karoliny urodziły się przed ślubem z 1827 roku, choć rodziców zapisano tak samo. Wyjaśnić to mogą dopiero skany. Karolina, córka Antoniego i Rozalii, wyszła w 1851 roku za Józefa Czajkowskiego. Nie wiadomo, która to z nich."
-        },
-        {
-         "akapit": "Jan, syn Antoniego i Rozalii, występuje w dwóch ślubach: w 1862 i w 1867 roku. Mógł to być jeden Jan, który ożenił się ponownie, albo dwóch braci. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
-        },
-        {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenia Karolina 1821 i Karolina 1822 (bez numerów aktów), 142/1827; śluby 16/1851, 9/1859, 52/1859, 52/1862, 25/1867",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
-        }
-       ]
-      }
-     ]
-    },
     {
      "tytul": "W aktach",
      "lata": "1859",
@@ -938,7 +785,7 @@
     },
     {
      "imie": "Karolina",
-     "opis": "ur. 1822, Pilakolnie"
+     "opis": "ur. 1822, Pilakolnie; ślub 1851 z Józefem Czajkowskim (akt nr 16), jej albo starszej Karoliny"
     },
     {
      "imie": "Michał",
@@ -999,6 +846,13 @@
        ]
       }
      ]
+    }
+   ],
+   "lista_dzieci": [
+    {
+     "imie": "Rozalia",
+     "strona": "michal-i-rozalia",
+     "opis": "ślub 4 grudnia 1859, Niemenczyn"
     }
    ]
   },
@@ -1141,30 +995,6 @@
      ]
     },
     {
-     "tytul": "Dzieci w aktach",
-     "lata": "1887–1919",
-     "historie": [
-      {
-       "tytul": "Wpisy w Genetece",
-       "elementy": [
-        {
-         "akapit": "Geneteka podaje ośmioro dzieci Antoniego i Antoniny: Bolesława, Alfonsa, Franciszkę, Eleonorę, Wacława, Edwarda, Witolda i Alinę. Wacław, Edward i Witold zmarli jako małe dzieci, a Alfons w 1918 roku. Wszystkie wpisy są z parafii Niemenczyn. Poza aktem Aliny dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
-        },
-        {
-         "akapit": "Przy Kazimierzu, urodzonym w 1902 roku, indeks podaje matkę Apolonię Wojtkiewicz zamiast Antoniny. Może to być pomyłka w imieniu albo dziecko innej pary. Rozstrzygnie to dopiero skan aktu nr 97/1902."
-        },
-        {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenia 150/1887, 198/1889, 33/1892, 276/1893, 116/1896, 297/1897, 208/1899, 97/1902, 8/1907; śluby 65/1910, 39/1918, 54/1919; zgony 159/1896, 106/1898, 133/1901, 235/1918",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
      "tytul": "W aktach",
      "lata": "1907",
      "historie": [
@@ -1212,27 +1042,6 @@
     }
    ],
    "tresc": [
-    {
-     "tytul": "Dzieci w aktach",
-     "lata": "1860–1871",
-     "historie": [
-      {
-       "tytul": "Wpisy w Genetece",
-       "elementy": [
-        {
-         "akapit": "Geneteka podaje w parafii Niemenczyn urodzenia Antoniego, Urszuli i Racheli, dzieci Onufrego i Anny. Przy urodzeniu Urszuli nie ma nazwiska matki. W 1871 roku zapisano zgon Urszuli, najpewniej tej urodzonej w 1863. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów. Lista dzieci może być niepełna."
-        },
-        {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenia 176/1860, 171/1863, 132/1866, zgon 194/1871",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
-        }
-       ]
-      }
-     ]
-    },
     {
      "tytul": "W aktach",
      "lata": "1886",
@@ -1283,7 +1092,7 @@
     "fakty": [
      [
       "Ślub",
-      "1857, Niemenczyn"
+      "1857, Niemenczyn (akt nr 16, Geneteka)"
      ]
     ]
    },
@@ -1293,7 +1102,7 @@
     "fakty": [
      [
       "Ślub",
-      "1857, Niemenczyn"
+      "1857, Niemenczyn (akt nr 16, Geneteka)"
      ],
      [
       "Nazwisko po mężu",
@@ -1311,48 +1120,6 @@
     }
    ],
    "tresc": [
-    {
-     "tytul": "Ślub",
-     "lata": "1857",
-     "historie": [
-      {
-       "tytul": "Wpis o ślubie w Genetece",
-       "elementy": [
-        {
-         "akapit": "Jerzy i Franciszka pobrali się w parafii Niemenczyn w 1857 roku. Rodzicami Jerzego byli Wawrzyniec i Katarzyna z d. Iwaniec, a rodzicami Franciszki Józef i Rozalia z d. Czaplińska. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
-        },
-        {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 16/1857",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "tytul": "Dzieci w aktach",
-     "lata": "1861–1862",
-     "historie": [
-      {
-       "tytul": "Wpisy w Genetece",
-       "elementy": [
-        {
-         "akapit": "Geneteka podaje dwoje dzieci Jerzego i Franciszki: Aleksandra i Antoninę. Urodzenia z lat 1829–1859 nie są w Genetece zindeksowane dla tej parafii, więc starszych dzieci może brakować. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
-        },
-        {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenia 127/1861, 232/1862",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
-        }
-       ]
-      }
-     ]
-    },
     {
      "tytul": "W aktach",
      "lata": "1886",
@@ -1410,27 +1177,12 @@
      "strona": "jerzy-i-franciszka"
     }
    ],
-   "tresc": [
+   "tresc": [],
+   "lista_dzieci": [
     {
-     "tytul": "W aktach",
-     "lata": "1857",
-     "historie": [
-      {
-       "tytul": "Ślub syna Jerzego",
-       "elementy": [
-        {
-         "akapit": "Wawrzyniec i Katarzyna są zapisani w Genetece jako rodzice Jerzego przy ślubie z 1857 roku. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
-        },
-        {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 16/1857",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
-        }
-       ]
-      }
-     ]
+     "imie": "Jerzy",
+     "strona": "jerzy-i-franciszka",
+     "opis": "ślub 1857, Niemenczyn (akt nr 16)"
     }
    ]
   },
@@ -1457,27 +1209,12 @@
      "strona": "jerzy-i-franciszka"
     }
    ],
-   "tresc": [
+   "tresc": [],
+   "lista_dzieci": [
     {
-     "tytul": "W aktach",
-     "lata": "1857",
-     "historie": [
-      {
-       "tytul": "Ślub córki Franciszki",
-       "elementy": [
-        {
-         "akapit": "Józef i Rozalia są zapisani w Genetece jako rodzice Franciszki przy ślubie z 1857 roku. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
-        },
-        {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 16/1857",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
-        }
-       ]
-      }
-     ]
+     "imie": "Franciszka",
+     "strona": "jerzy-i-franciszka",
+     "opis": "ślub 1857, Niemenczyn (akt nr 16)"
     }
    ]
   },
@@ -1504,27 +1241,12 @@
      "strona": "antoni-i-rozalia"
     }
    ],
-   "tresc": [
+   "tresc": [],
+   "lista_dzieci": [
     {
-     "tytul": "W aktach",
-     "lata": "1827",
-     "historie": [
-      {
-       "tytul": "Ślub syna Antoniego",
-       "elementy": [
-        {
-         "akapit": "Antoni i Marianna są zapisani w Genetece jako rodzice Antoniego przy ślubie z 1827 roku. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
-        },
-        {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 37/1827",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
-        }
-       ]
-      }
-     ]
+     "imie": "Antoni",
+     "strona": "antoni-i-rozalia",
+     "opis": "ślub 1827, Niemenczyn (akt nr 37)"
     }
    ]
   },
@@ -1551,27 +1273,12 @@
      "strona": "antoni-i-rozalia"
     }
    ],
-   "tresc": [
+   "tresc": [],
+   "lista_dzieci": [
     {
-     "tytul": "W aktach",
-     "lata": "1827",
-     "historie": [
-      {
-       "tytul": "Ślub córki Rozalii",
-       "elementy": [
-        {
-         "akapit": "Mateusz i Marianna są zapisani w Genetece jako rodzice Rozalii przy ślubie z 1827 roku. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
-        },
-        {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 37/1827",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
-        }
-       ]
-      }
-     ]
+     "imie": "Rozalia",
+     "strona": "antoni-i-rozalia",
+     "opis": "ślub 1827, Niemenczyn (akt nr 37)"
     }
    ]
   },
@@ -1598,29 +1305,7 @@
      "strona": "mateusz-i-konstancja"
     }
    ],
-   "tresc": [
-    {
-     "tytul": "W aktach",
-     "lata": "1818–1864",
-     "historie": [
-      {
-       "tytul": "Urodzenie i ślub syna Mateusza",
-       "elementy": [
-        {
-         "akapit": "Szymon i Marianna są zapisani w Genetece jako rodzice Mateusza przy ślubie z 1864 roku. Te same imiona rodziców ma Mateusz urodzony w 1818 roku w Żukańcach, najpewniej ten sam. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
-        },
-        {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenie Mateusz 1818 (bez numeru aktu), ślub 51/1864",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
-        }
-       ]
-      }
-     ]
-    }
-   ],
+   "tresc": [],
    "lista_dzieci": [
     {
      "imie": "Mateusz",
@@ -1652,27 +1337,12 @@
      "strona": "mateusz-i-konstancja"
     }
    ],
-   "tresc": [
+   "tresc": [],
+   "lista_dzieci": [
     {
-     "tytul": "W aktach",
-     "lata": "1864",
-     "historie": [
-      {
-       "tytul": "Ślub córki Konstancji",
-       "elementy": [
-        {
-         "akapit": "Antoni i Rozalia są zapisani w Genetece jako rodzice Konstancji przy ślubie z 1864 roku. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
-        },
-        {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, Litwa, parafia Niemenczyn: ślub 51/1864",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
-        }
-       ]
-      }
-     ]
+     "imie": "Konstancja",
+     "strona": "mateusz-i-konstancja",
+     "opis": "ślub 1864, Niemenczyn (akt nr 51)"
     }
    ]
   }
