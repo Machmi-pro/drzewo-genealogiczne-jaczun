@@ -146,11 +146,11 @@
    "jezyk": "polski",
    "oryginal": [
     "Jaczunów. N. 37. [Dzień ślubu:] 24.",
-    "Tysiąc osmset dwudziestego siodmego dnia dwudziestego czwartego Października w Kościele parafijalnym Niemenczyńskim X. Maciey Hedyk [?] wikaryusz tego Kościoła po wyszłych trzech zapowiedziach, pierwszey dnia dziewiątego, drugiey szesnastego, trzeciey dwudziestego trzeciego w przytomności ludu na nabożeństwo zgromadzonego.",
+    "Tysiąc osmset dwudziestego siodmego dnia dwudziestego czwartego Października w Kościele parafijalnym Niemenczyńskim X. Maciey Hedyk wikaryusz tego Kościoła po wyszłych trzech zapowiedziach, pierwszey dnia dziewiątego, drugiey szesnastego, trzeciey dwudziestego trzeciego w przytomności ludu na nabożeństwo zgromadzonego.",
     "Pracowitych Antoniego Jaczuna młodzieńca lat dwadzieścia pięć z Rozalią Jackiewiczowną panną z Pilekolnia lat dwadzieścia siedm oboich tego Kościoła parafijan po ścisłym z obustron na piśmie uczynionym Examinie o przeszkodach do małżeństwa i po nieodkryciu żadney z nich, niemniey po oświadczeniu przez nowożeńców na takowy związek wzajemnego zgodzenia się znakami zewnętrznemi wyrażonego.",
     "Pracowitych Antoniego i Maryany z Piatowiczów [?] Jaczunow ślubnych małżonków syna z pracowitych Mateusza i Maryany z Ławińskich Jackiewiczów ślubnych małżonków córką przez słowo czas teraźnieyszy oznaczaiące związkiem małżeńskim powiązał i w obliczu Kościoła uroczyście pobłogosławił przy świadkach wiary godnych mianowicie na ten cel użytych pracowici Wincenty Ingielewicz, Jerzy Trypucki."
    ],
-   "uwaga": "Data w akcie jest według kalendarza juliańskiego (starego stylu). „Pracowity” to dawne określenie chłopa. Niepewne są nazwiska wikariusza (Hedyk) i matki Antoniego: skan dopuszcza też Piałowicz, a Geneteka podaje Piatowicz."
+   "uwaga": "Data w akcie jest według kalendarza juliańskiego (starego stylu). „Pracowity” to dawne określenie chłopa. Niepewne jest nazwisko matki Antoniego: skan dopuszcza też Piałowicz, a Geneteka podaje Piatowicz."
   },
   "antoni-i-justyna-1846": {
    "jezyk": "polski",
@@ -161,6 +161,16 @@
     "Pracowitych Antoniego i Maryanny z Pietrowiczow [?] Jaczunow ślubnych małżonkow syna z pracowitych Macieja i Wiktoryi z Baruwiczow [?] Zagorskich ślubnych małżonkow córką przez słowa czas teraźniejszy oznaczające związkiem małżeńskim połączył i ich uroczyście w obliczu Kościoła pobłogosławił przy wiary godnych świadkach na ten cel mianowicie użytych pracowitych Wincentego Ingielewicza [?], Dominika Gasperowicza [?], Antoniego Ingielewicza [?] i w przytomności wielu innych zgromadzonych."
    ],
    "uwaga": "Data w akcie jest według kalendarza juliańskiego (starego stylu). „Pracowity” to dawne określenie chłopa. Pismo jest trudne: nazwiska panieńskie obu matek, nazwiska księdza i świadków oraz końcówka nazwy wsi są odczytane niepewnie."
+  },
+  "michal-1827": {
+   "jezyk": "polski",
+   "oryginal": [
+    "Jaczunów. N. 142. [Data urodzenia:] 29. [Data chrztu:] 1.",
+    "Tysiąc Osmset dwódziestego Siodmego dnia pierwszego Października w Kościele Parafialnym Niemenczyńskim ochrzczono niemowlę z o. SS. imieniem Michał odemnie X. Macieja Hedyka Wikaryusza tego Kościoła.",
+    "Pracowitych Antoniego i Rozalii Jackiewiczów Jaczunow [skreślone: nie-] prawego Łoża Syn narodzony we wsi Pilekolnie dnia dwodziestego dziewiątego miesiąca września.",
+    "Trzymaiący do chrztu Marcin Stackiewicz [?] Szlach: z Maryanną Paszkiewiczową [?]."
+   ],
+   "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu). „Z o. SS.” znaczy: z olejami świętymi. „Szlach:” to skrót od „szlachcic”. Nazwiska chrzestnych są odczytane niepewnie."
   }
  },
  "pary": [
@@ -525,6 +535,10 @@
     "rodzice": "antoni-i-rozalia",
     "fakty": [
      [
+      "Chrzest",
+      "13 października 1827, Niemenczyn"
+     ],
+     [
       "Ślub",
       "4 grudnia 1859, Niemenczyn"
      ],
@@ -533,8 +547,9 @@
       "Niemenczyn (1859)"
      ]
     ],
-    "uwaga": "Rok i miejsce urodzenia według Geneteki (akt nr 142/1827). Z wieku w akcie ślubu (34 lata) wychodziłby rok ok. 1825.",
-    "ur_miejsce": "Pilekolnie"
+    "uwaga": "W akcie chrztu daty starego stylu: urodzony 29 września, ochrzczony 1 października 1827. W akcie ślubu z 1859 podano wiek 34 lata, choć miał 32.",
+    "ur_miejsce": "Pilekolnie",
+    "ur_data": "11 października 1827"
    },
    "ona": {
     "imie": "Rozalia",
@@ -567,6 +582,45 @@
    ],
    "tresc": [
     {
+     "tytul": "Dzieciństwo",
+     "lata": "1827",
+     "historie": [
+      {
+       "tytul": "Akt chrztu Michała",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/michal-akt-chrztu-1827.jpg",
+          "podpis": "Akt chrztu Michała, w języku polskim",
+          "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt chrztu nr 142/1827. FamilySearch",
+          "url": "https://www.familysearch.org/a80df851-95db-438d-bbd4-d3fb9fbeb729",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Michał urodził się 11 października 1827 roku (29 września starego stylu) we wsi Pilekolnie. Ochrzcił go dwa dni później w kościele w Niemenczynie wikariusz, ks. Maciej Hedyk. Rodzicami chrzestnymi zostali szlachcic Marcin Stackiewicz i Marianna Paszkiewiczowa (nazwiska niepewne)."
+        },
+        {
+         "akapit": "Rodzice Michała, Antoni i Rozalia, wzięli ślub dopiero 25 dni po jego urodzeniu. Ksiądz zapisał go jako syna „nieprawego łoża”, a potem przekreślono „nie”, tak że wpis brzmi „prawego łoża”. Poprawiono to najpewniej po ślubie rodziców."
+        },
+        {
+         "akt": "michal-1827"
+        },
+        {
+         "galeria": [
+          {
+           "plik": "skany/michal-akt-chrztu-1827-strona.jpg",
+           "podpis": "Cała karta księgi chrztów, akty nr 135–149",
+           "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt chrztu nr 142/1827. FamilySearch",
+           "url": "https://www.familysearch.org/a80df851-95db-438d-bbd4-d3fb9fbeb729"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
      "tytul": "Ślub",
      "lata": "4 grudnia 1859",
      "historie": [
@@ -583,7 +637,7 @@
          }
         },
         {
-         "akapit": "Michał i Rozalia pobrali się w kościele w Niemenczynie 4 grudnia 1859 roku (22 listopada starego stylu). Michał miał 34 lata i pochodził z miasteczka Niemenczyn. Rozalia miała 22 lata i pochodziła z zaścianka w tej samej parafii. Ślubu udzielił wikariusz, ks. Adam Kolenda."
+         "akapit": "Michał i Rozalia pobrali się w kościele w Niemenczynie 4 grudnia 1859 roku (22 listopada starego stylu). Michał miał 32 lata (w akcie wpisano 34) i pochodził z miasteczka Niemenczyn. Rozalia miała 22 lata i pochodziła z zaścianka w tej samej parafii. Ślubu udzielił wikariusz, ks. Adam Kolenda."
         },
         {
          "akapit": "Świadkami byli Karol Bujło, Jan Jaczun, Antoni Trabuć (nazwisko niepewne), Józef Rodziewicz, Jan Rodziewicz i Kazimierz Parszuta."
@@ -825,13 +879,13 @@
          }
         },
         {
-         "akapit": "Antoni i Rozalia pobrali się w kościele w Niemenczynie 5 listopada 1827 roku (24 października starego stylu). Antoni miał 25 lat i był kawalerem, Rozalia miała 27 lat, była panną i pochodziła z Pilekolni. Oboje byli chłopami. Ślubu udzielił wikariusz, ks. Maciej Hedyk (nazwisko niepewne)."
+         "akapit": "Antoni i Rozalia pobrali się w kościele w Niemenczynie 5 listopada 1827 roku (24 października starego stylu). Antoni miał 25 lat i był kawalerem, Rozalia miała 27 lat, była panną i pochodziła z Pilekolni. Oboje byli chłopami. Ślubu udzielił wikariusz, ks. Maciej Hedyk."
         },
         {
          "akapit": "Świadkami byli Wincenty Ingielewicz i Jerzy Trypucki."
         },
         {
-         "akapit": "Karolina z 1821, Karolina z 1822 i zapewne także Michał z 1827 roku urodzili się przed tym ślubem, choć Geneteka podaje przy nich tych samych rodziców. Wyjaśnić to mogą dopiero ich akty chrztu."
+         "akapit": "Ich syn Michał urodził się 25 dni przed tym ślubem. Jego akt chrztu jest na stronie Michała i Rozalii. Przed ślubem urodziły się też według Geneteki dwie Karoliny, w 1821 i 1822 roku."
         },
         {
          "akt": "antoni-i-rozalia-1827"
@@ -862,7 +916,8 @@
           "plik": "skany/antoni-i-justyna-akt-slubu-1846.jpg",
           "podpis": "Akt ślubu Antoniego i Justyny, w języku polskim",
           "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 38/1846. ePaveldas",
-          "szeroko": true
+          "szeroko": true,
+          "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-29/original/0011-53365F46D2E53AE5033279FF28CF5C59.jpg"
          }
         },
         {
@@ -879,7 +934,8 @@
           {
            "plik": "skany/antoni-i-justyna-akt-slubu-1846-strona.jpg",
            "podpis": "Cała karta księgi ślubów, akty nr 36–39 z 1846 i 1–2 z 1847",
-           "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 38/1846. ePaveldas"
+           "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 38/1846. ePaveldas",
+           "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-29/original/0011-53365F46D2E53AE5033279FF28CF5C59.jpg"
           }
          ]
         }
@@ -889,8 +945,23 @@
     },
     {
      "tytul": "W aktach",
-     "lata": "1859",
+     "lata": "1827–1859",
      "historie": [
+      {
+       "tytul": "Chrzest syna Michała",
+       "elementy": [
+        {
+         "akapit": "Antoni i Rozalia są zapisani jako rodzice Michała w jego akcie chrztu z 1827 roku. Skan i pełny tekst aktu są na stronie Michała i Rozalii."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Parafia rzymskokatolicka Niemenczyn, akt chrztu nr 142/1827. FamilySearch",
+          "url": "https://www.familysearch.org/a80df851-95db-438d-bbd4-d3fb9fbeb729"
+         }
+        }
+       ]
+      },
       {
        "tytul": "Ślub syna Michała",
        "elementy": [
@@ -921,7 +992,7 @@
     {
      "imie": "Michał",
      "strona": "michal-i-rozalia",
-     "opis": "ur. 1827, Pilekolnie (akt nr 142)"
+     "opis": "ur. 11 października 1827, Pilekolnie"
     },
     {
      "imie": "Justyna",
