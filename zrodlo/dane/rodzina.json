@@ -91,6 +91,24 @@
     "Rodzicami chrzestnymi byli Tadeusz Maciszewski z Rozalią Kitkiewiczową."
    ],
    "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu)."
+  },
+  "alina-1907": {
+   "jezyk": "rosyjski",
+   "oryginal": [
+    "[Фамилія окрещеннаго:] Стефановичей. № 8. [Женскаго пола:] 5. [Число: рожденія] 1. [крещенія] 7.",
+    "Тысяча девятьсотъ седьмаго года Января седьмаго дня въ Неменчинскомъ Римско-Католическомъ Приходскомъ Костелѣ окрещенъ младенецъ по имени Алина, Кс. Эдуардомъ Докурно Викарнымъ онаго Костела съ совершеніемъ всѣхъ обрядовъ таинства.",
+    "Кр. Неменчинской волости Антона и Антонины изъ Войткевичей Стефановичей закон. супр. дочь родившаяся сего года Января 1 дня въ Скляришкахъ сего прихода.",
+    "Воспріемниками были Игнатій Стефановичъ съ Еленою Стефановичъ дѣвицею.",
+    "[Późniejsze dopiski po polsku:] Alina Stefanowiczówna poślub. Jana Jaczuna w t. K. 1931 r. 6 X. [Inną ręką:] 17/VI 46"
+   ],
+   "przeklad": [
+    "[Nazwisko ochrzczonej:] Stefanowicz. Nr 8. [Dziewczynki:] 5. [Dzień urodzenia:] 1. [Dzień chrztu:] 7.",
+    "Tysiąc dziewięćset siódmego roku, siódmego dnia stycznia, w niemenczyńskim rzymskokatolickim kościele parafialnym ochrzczone zostało niemowlę imieniem Alina przez ks. Edwarda Dokurno, wikariusza tegoż kościoła, z dopełnieniem wszystkich obrzędów sakramentu.",
+    "Włościan gminy niemenczyńskiej Antoniego i Antoniny z Wojtkiewiczów Stefanowiczów, prawowitych małżonków, córka, urodzona tegoż roku, 1 dnia stycznia, w Sklaryszkach, w tejże parafii.",
+    "Rodzicami chrzestnymi byli Ignacy Stefanowicz z Heleną Stefanowicz, panną.",
+    "[Późniejsze dopiski po polsku:] Alina Stefanowiczówna poślubiła Jana Jaczuna w t[utejszym] k[ościele] 6 października 1931 r. [Inną ręką:] 17 VI 1946."
+   ],
+   "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu), w XX wieku o 13 dni wcześniejsze. Polska forma nazwy miejscowości („въ Скляришкахъ”) jest odtworzona z rosyjskiego zapisu. Data „17/VI 46” jest powtórzona także po lewej stronie wpisu, w poprzek kolumn."
   }
  },
  "pary": [
@@ -123,20 +141,26 @@
     "nazwisko": "Stefanowicz",
     "fakty": [
      [
+      "Chrzest",
+      "20 stycznia 1907, Niemenczyn"
+     ],
+     [
       "Ślub",
       "6 października 1931, Niemenczyn"
      ]
     ],
-    "uwaga": "Rok urodzenia i rodzice według indeksu Geneteki (Niemenczyn, akt nr 8/1907), bez wglądu w skan. Nazwisko i data ślubu według dopisku przy akcie chrztu Jana.",
+    "uwaga": "W akcie chrztu daty starego stylu: urodzona 1 stycznia, ochrzczona 7 stycznia 1907.",
     "ur": "1907",
     "ojciec": "Antoni Stefanowicz",
     "matka": "Antonina z d. Wojtkiewicz",
-    "rodzice": "antoni-i-antonina"
+    "rodzice": "antoni-i-antonina",
+    "ur_data": "14 stycznia 1907",
+    "ur_miejsce": "Sklaryszki"
    },
    "tresc": [
     {
      "tytul": "Dzieciństwo",
-     "lata": "1897",
+     "lata": "1897–1907",
      "historie": [
       {
        "tytul": "Akt chrztu Jana",
@@ -167,6 +191,36 @@
          ]
         }
        ]
+      },
+      {
+       "tytul": "Akt chrztu Aliny",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/alina-akt-chrztu-1907.jpg",
+          "podpis": "Akt chrztu Aliny, w języku rosyjskim, z polskim dopiskiem o ślubie",
+          "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt chrztu nr 8/1907. ePaveldas",
+          "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-24/original/0078-A2620C9822E3B5DCFCDB4801AE7F760E.jpg",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Alina urodziła się 14 stycznia 1907 roku (1 stycznia starego stylu) w Sklaryszkach w parafii Niemenczyn, dziś najpewniej Sklėriškės. Ochrzcił ją 20 stycznia (7 stycznia starego stylu) w kościele w Niemenczynie wikariusz, ks. Edward Dokurno. Rodzice, Antoni i Antonina z Wojtkiewiczów, byli włościanami gminy niemenczyńskiej. Rodzicami chrzestnymi zostali Ignacy Stefanowicz i Helena Stefanowicz, panna."
+        },
+        {
+         "akt": "alina-1907"
+        },
+        {
+         "galeria": [
+          {
+           "plik": "skany/alina-akt-chrztu-1907-strona.jpg",
+           "podpis": "Cała karta księgi chrztów, akty nr 6–10",
+           "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt chrztu nr 8/1907. ePaveldas",
+           "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-24/original/0078-A2620C9822E3B5DCFCDB4801AE7F760E.jpg"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -175,14 +229,14 @@
      "lata": "6 października 1931",
      "historie": [
       {
-       "tytul": "Dopisek o ślubie",
+       "tytul": "Dopiski o ślubie",
        "elementy": [
         {
-         "akapit": "Przy akcie chrztu Jana dopisano później po polsku, że 6 października 1931 roku poślubił Alinę Stefanowiczównę „w t. K.”, czyli najpewniej w tutejszym kościele, w Niemenczynie. Jan miał wtedy 34 lata."
+         "akapit": "Przy aktach chrztu Jana i Aliny dopisano później po polsku, że pobrali się 6 października 1931 roku „w t. K.”, czyli najpewniej w tutejszym kościele, w Niemenczynie. Jan miał wtedy 34 lata, a Alina 24. Przy akcie Aliny jest też data 17 czerwca 1946 roku, bez wyjaśnienia, czego dotyczy."
         },
         {
          "transkrypcja": {
-          "naglowek": "Dopisek na marginesie",
+          "naglowek": "Dopisek przy akcie Jana",
           "linie": [
            "Jan Jaczun",
            "poślub. Alinę",
@@ -192,10 +246,30 @@
          }
         },
         {
+         "transkrypcja": {
+          "naglowek": "Dopisek przy akcie Aliny",
+          "linie": [
+           "Alina Stefano-",
+           "wiczówna poślub.",
+           "Jana Jaczuna",
+           "w t. K. 1931 r.",
+           "6 X",
+           "17/VI 46"
+          ]
+         }
+        },
+        {
          "przypis": {
           "etykieta": "Źródło:",
           "tekst": "Parafia rzymskokatolicka Niemenczyn, akt chrztu nr 238/1897. ePaveldas",
           "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-14/original/0027-6C379B2423AC404C780FE0A9120E047A.jpg"
+         }
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Parafia rzymskokatolicka Niemenczyn, akt chrztu nr 8/1907. ePaveldas",
+          "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-24/original/0078-A2620C9822E3B5DCFCDB4801AE7F760E.jpg"
          }
         }
        ]
@@ -942,6 +1016,10 @@
       "1886, Niemenczyn"
      ],
      [
+      "Miejsce urodzenia córki",
+      "Sklaryszki (1907)"
+     ],
+     [
       "Nazwisko po mężu",
       "Stefanowicz"
      ]
@@ -991,7 +1069,7 @@
     {
      "imie": "Alina",
      "strona": "jan-i-alina",
-     "opis": "ur. 1907 (akt nr 8)"
+     "opis": "ur. 14 stycznia 1907, Sklaryszki"
     }
    ],
    "tresc": [
@@ -1024,7 +1102,7 @@
        "tytul": "Wpisy w Genetece",
        "elementy": [
         {
-         "akapit": "Geneteka podaje ośmioro dzieci Antoniego i Antoniny: Bolesława, Alfonsa, Franciszkę, Eleonorę, Wacława, Edwarda, Witolda i Alinę. Wacław, Edward i Witold zmarli jako małe dzieci, a Alfons w 1918 roku. Wszystkie wpisy są z parafii Niemenczyn. Dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
+         "akapit": "Geneteka podaje ośmioro dzieci Antoniego i Antoniny: Bolesława, Alfonsa, Franciszkę, Eleonorę, Wacława, Edwarda, Witolda i Alinę. Wacław, Edward i Witold zmarli jako małe dzieci, a Alfons w 1918 roku. Wszystkie wpisy są z parafii Niemenczyn. Poza aktem Aliny dane pochodzą z indeksu Geneteki, bez wglądu w skany aktów."
         },
         {
          "akapit": "Przy Kazimierzu, urodzonym w 1902 roku, indeks podaje matkę Apolonię Wojtkiewicz zamiast Antoniny. Może to być pomyłka w imieniu albo dziecko innej pary. Rozstrzygnie to dopiero skan aktu nr 97/1902."
@@ -1034,6 +1112,27 @@
           "etykieta": "Źródło:",
           "tekst": "Geneteka, Litwa, parafia Niemenczyn: urodzenia 150/1887, 198/1889, 33/1892, 276/1893, 116/1896, 297/1897, 208/1899, 97/1902, 8/1907; śluby 65/1910, 39/1918, 54/1919; zgony 159/1896, 106/1898, 133/1901, 235/1918",
           "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "W aktach",
+     "lata": "1907",
+     "historie": [
+      {
+       "tytul": "Chrzest córki Aliny",
+       "elementy": [
+        {
+         "akapit": "Antoni i Antonina są zapisani jako rodzice Aliny w jej akcie chrztu z 1907 roku. Byli włościanami gminy niemenczyńskiej, a Alina urodziła się w Sklaryszkach. Skan i pełny tekst aktu są na stronie Jana i Aliny."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Parafia rzymskokatolicka Niemenczyn, akt chrztu nr 8/1907. ePaveldas",
+          "url": "https://www.epaveldas.lt/static/arch-bucket/1400-1-24/original/0078-A2620C9822E3B5DCFCDB4801AE7F760E.jpg"
          }
         }
        ]
