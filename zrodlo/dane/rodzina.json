@@ -209,6 +209,16 @@
     "Rodzicami chrzestnymi byli Adam Miszkuniec z Heleną Walentynowiczówną."
    ],
    "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu). Nazwisko w akcie: „Мешкюнцевъ”, „Мешкюнецъ”, co brzmi raczej jak Mieszkuniec."
+  },
+  "jozef-i-marianna-1822": {
+   "jezyk": "polski",
+   "oryginal": [
+    "[Nazwisko miejsca:] [Ka]rweliszki [?]. [Dzień ślubu:] 25 [lipca 1822].",
+    "Józef Rudziewicz kawaler, Maryanna Zinkiewiczowna panna po wyszłych trzech zapowiedziach bez żadney przeszkody kanoniczney zawarli stan małżeński.",
+    "[Imię i nazwisko kapłana dającego ślub:] Xiądz Alexander Hurczyn [?] administrator niemenczyński.",
+    "[Świadkowie:] Gabryel Barkowski, Wawrzyniec Nanuszewicz [?], Franciszek Zinkiewicz."
+   ],
+   "uwaga": "Data w akcie jest według kalendarza juliańskiego (starego stylu). Wpis nie ma numeru i nie podaje wieku ani rodziców. Początek nazwy miejscowości jest zasłonięty w zszyciu księgi. Nazwisko księdza i świadka Wawrzyńca są odczytane niepewnie."
   }
  },
  "pary": [
@@ -1198,17 +1208,29 @@
    "pokolenie": 4,
    "on": {
     "imie": "Józef",
-    "nazwisko": "Rodziewicz"
+    "nazwisko": "Rodziewicz",
+    "fakty": [
+     [
+      "Ślub",
+      "6 sierpnia 1822, Niemenczyn"
+     ]
+    ],
+    "uwaga": "W akcie ślubu z 1822 nazwisko zapisano jako Rudziewicz, w akcie ślubu córki z 1859 jako Rodziewicz."
    },
    "ona": {
     "imie": "Marianna",
     "nazwisko": "Zenkiewicz",
     "fakty": [
      [
+      "Ślub",
+      "6 sierpnia 1822, Niemenczyn"
+     ],
+     [
       "Nazwisko po mężu",
       "Rodziewicz"
      ]
-    ]
+    ],
+    "uwaga": "Nazwisko panieńskie w akcie ślubu z 1822: Zinkiewicz, w akcie ślubu córki z 1859: Zenkiewicz."
    },
    "dzieci": [
     {
@@ -1217,6 +1239,48 @@
     }
    ],
    "tresc": [
+    {
+     "tytul": "Ślub",
+     "lata": "6 sierpnia 1822",
+     "historie": [
+      {
+       "tytul": "Akt ślubu Józefa i Marianny",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/jozef-i-marianna-akt-slubu-1822.jpg",
+          "podpis": "Akt ślubu Józefa i Marianny, w języku polskim",
+          "zrodlo": "Parafia rzymskokatolicka Niemenczyn, księga ślubów, 25 lipca 1822. FamilySearch",
+          "url": "https://www.familysearch.org/151c3d12-44c0-4f59-9bbc-8e0443307704",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Józef, kawaler, i Marianna, panna, pobrali się w parafii Niemenczyn 6 sierpnia 1822 roku (25 lipca starego stylu). Przy wpisie podano miejscowość, najpewniej Karweliszki. Ślubu udzielił administrator parafii, ks. Aleksander Hurczyn (nazwisko niepewne)."
+        },
+        {
+         "akapit": "Świadkami byli Gabriel Barkowski, Wawrzyniec Nanuszewicz (nazwisko niepewne) i Franciszek Zinkiewicz."
+        },
+        {
+         "akapit": "To najpewniej rodzice Rozalii, która w 1859 roku wyszła za Michała Jaczuna: zgadzają się imiona obojga, parafia i nazwiska, zapisane tu nieco inaczej. Wpis z 1822 roku nie podaje rodziców ani wieku, więc więcej z niego nie wynika."
+        },
+        {
+         "akt": "jozef-i-marianna-1822"
+        },
+        {
+         "galeria": [
+          {
+           "plik": "skany/jozef-i-marianna-akt-slubu-1822-strona.jpg",
+           "podpis": "Cała strona księgi ślubów, styczeń–lipiec 1822",
+           "zrodlo": "Parafia rzymskokatolicka Niemenczyn, księga ślubów, 25 lipca 1822. FamilySearch",
+           "url": "https://www.familysearch.org/151c3d12-44c0-4f59-9bbc-8e0443307704"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
     {
      "tytul": "W aktach",
      "lata": "1859",
