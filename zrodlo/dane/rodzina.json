@@ -219,6 +219,16 @@
     "[Świadkowie:] Gabryel Barkowski, Wawrzyniec Nanuszewicz [?], Franciszek Zinkiewicz."
    ],
    "uwaga": "Data w akcie jest według kalendarza juliańskiego (starego stylu). Wpis nie ma numeru i nie podaje wieku ani rodziców. Początek nazwy miejscowości jest zasłonięty w zszyciu księgi. Nazwisko księdza i świadka Wawrzyńca są odczytane niepewnie."
+  },
+  "jozef-i-rozalia-1827": {
+   "jezyk": "polski",
+   "oryginal": [
+    "Kozłowskich. N. 23. [Dzień ślubu:] 10.",
+    "Tysiąc osmset dwudziestego siodmego dnia dziewiątego Października w Kościele parafijalnym Niemenczyńskim X. Maciey Hedyk wikaryusz tego Kościoła po wyszłych trzech zapowiedziach, pierwszey dnia dwudziestego piątego Września, drugiey trzeciego Października, trzeciey dziewiątego w przytomności ludu na nabożeństwo zgromadzonego.",
+    "Urodzonych Józefa Kozłowskiego młodziana lat trzydzieści dwa z Rozalią Czaplińską panną lat trzydzieści z Maejun [?] oboich tego Kościoła parafian po ścisłym na piśmie uczynionym z obustron Examinie o przeszkodach do małżeństwa i po nieodkryciu żadney z nich, niemniey po oświadczeniu przez nowożeńców na takowy związek wzajemnego zgodzenia się znakami zewnętrznemi wyrażonego.",
+    "Urodzonych Karola i Konstancyi z Martyszunów Kozłowskich ślubnych małżonków syna z pracowitych Józefa i Heleny z Sarolów [?] Czaplińskich ślubnych małżonków córką przez słowo czas teraźnieyszy oznaczaiące związkiem małżeńskim powiązał i ich w obliczu Kościoła pobłogosławił przy świadkach wiary godnych mianowicie na ten cel użytych pracowity Gabryel Staliński, urodzony Wincenty Kozłowski."
+   ],
+   "uwaga": "Daty w akcie są według kalendarza juliańskiego (starego stylu). Dzień ślubu zapisano dwojako: w rubryce 10, a słownie „dziewiątego” października. „Urodzony” to dawny tytuł drobnej szlachty, „pracowity” to określenie chłopa. Nazwa miejscowości i nazwisko panieńskie Heleny są odczytane niepewnie."
   }
  },
  "pary": [
@@ -1692,17 +1702,37 @@
    "pokolenie": 4,
    "on": {
     "imie": "Józef",
-    "nazwisko": "Kozłowski"
+    "nazwisko": "Kozłowski",
+    "ur": "ok. 1795",
+    "ojciec": "Karol Kozłowski",
+    "matka": "Konstancja z d. Martyszun",
+    "rodzice": "karol-i-konstancja",
+    "fakty": [
+     [
+      "Ślub",
+      "21 lub 22 października 1827, Niemenczyn"
+     ]
+    ],
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (32 lata)."
    },
    "ona": {
     "imie": "Rozalia",
     "nazwisko": "Czaplińska",
     "fakty": [
      [
+      "Ślub",
+      "21 lub 22 października 1827, Niemenczyn"
+     ],
+     [
       "Nazwisko po mężu",
       "Kozłowska"
      ]
-    ]
+    ],
+    "ur": "ok. 1797",
+    "ojciec": "Józef Czapliński",
+    "matka": "Helena z d. Sarol (odczyt niepewny)",
+    "rodzice": "jozef-i-helena",
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (30 lat)."
    },
    "dzieci": [
     {
@@ -1710,12 +1740,59 @@
      "strona": "jerzy-i-franciszka"
     }
    ],
-   "tresc": [],
+   "tresc": [
+    {
+     "tytul": "Ślub",
+     "lata": "1827",
+     "historie": [
+      {
+       "tytul": "Akt ślubu Józefa i Rozalii",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/jozef-i-rozalia-akt-slubu-1827.jpg",
+          "podpis": "Akt ślubu Józefa i Rozalii nr 23, w języku polskim",
+          "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 23/1827. FamilySearch",
+          "url": "https://www.familysearch.org/e359d6c3-c4bd-4d00-bf67-057200e15dbe",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Józef, kawaler, miał 32 lata, a Rozalia, panna, 30. Pobrali się w kościele w Niemenczynie w październiku 1827 roku. Dzień zapisano dwojako: w rubryce 10, a słownie 9 października starego stylu, czyli 22 albo 21 października według dzisiejszego kalendarza. Ślubu udzielił wikariusz, ks. Maciej Hedyk."
+        },
+        {
+         "akapit": "Rodzicami Józefa byli Karol i Konstancja z domu Martyszun, a rodzicami Rozalii Józef i Helena, najpewniej z domu Sarol. Kozłowskich zapisano jako „urodzonych”, czyli z tytułem drobnej szlachty, a Czaplińskich jako „pracowitych”, czyli chłopów."
+        },
+        {
+         "akapit": "Świadkami byli Gabriel Staliński i Wincenty Kozłowski. Miejscowość przy nazwisku Rozalii wygląda na Maejuny (odczyt niepewny)."
+        },
+        {
+         "akt": "jozef-i-rozalia-1827"
+        },
+        {
+         "galeria": [
+          {
+           "plik": "skany/jozef-i-rozalia-akt-slubu-1827-strona.jpg",
+           "podpis": "Cała karta księgi ślubów, październik 1827",
+           "zrodlo": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 23/1827. FamilySearch",
+           "url": "https://www.familysearch.org/e359d6c3-c4bd-4d00-bf67-057200e15dbe"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
    "lista_dzieci": [
     {
      "imie": "Franciszka",
      "strona": "jerzy-i-franciszka",
      "opis": "ślub 1857, Niemenczyn (akt nr 16)"
+    },
+    {
+     "imie": "Aleksander",
+     "opis": "zm. 1834 (akt nr 6)"
     }
    ]
   },
@@ -1914,6 +1991,115 @@
      "imie": "Konstancja",
      "strona": "mateusz-i-konstancja",
      "opis": "ślub 1864, Niemenczyn (akt nr 51)"
+    }
+   ]
+  },
+  {
+   "id": "karol-i-konstancja",
+   "pokolenie": 5,
+   "on": {
+    "imie": "Karol",
+    "nazwisko": "Kozłowski"
+   },
+   "ona": {
+    "imie": "Konstancja",
+    "nazwisko": "Martyszun",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Kozłowska"
+     ]
+    ]
+   },
+   "dzieci": [
+    {
+     "imie": "Józef",
+     "strona": "jozef-i-rozalia"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "W aktach",
+     "lata": "1827",
+     "historie": [
+      {
+       "tytul": "Ślub syna Józefa",
+       "elementy": [
+        {
+         "akapit": "Karol i Konstancja są zapisani jako rodzice Józefa w akcie ślubu z 1827 roku, z tytułem „urodzeni”, którego używała drobna szlachta. Skan i pełny tekst aktu są na stronie Józefa i Rozalii."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 23/1827. FamilySearch",
+          "url": "https://www.familysearch.org/e359d6c3-c4bd-4d00-bf67-057200e15dbe"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "lista_dzieci": [
+    {
+     "imie": "Józef",
+     "strona": "jozef-i-rozalia",
+     "opis": "ślub 21 lub 22 października 1827, Niemenczyn"
+    }
+   ]
+  },
+  {
+   "id": "jozef-i-helena",
+   "pokolenie": 5,
+   "on": {
+    "imie": "Józef",
+    "nazwisko": "Czapliński"
+   },
+   "ona": {
+    "imie": "Helena",
+    "nazwisko": "Sarol",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Czaplińska"
+     ]
+    ],
+    "uwaga": "Nazwisko panieńskie odczytane niepewnie: „z Sarolow”."
+   },
+   "dzieci": [
+    {
+     "imie": "Rozalia",
+     "strona": "jozef-i-rozalia"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "W aktach",
+     "lata": "1827",
+     "historie": [
+      {
+       "tytul": "Ślub córki Rozalii",
+       "elementy": [
+        {
+         "akapit": "Józef i Helena są zapisani jako rodzice Rozalii w akcie ślubu z 1827 roku. Byli chłopami. Skan i pełny tekst aktu są na stronie Józefa i Rozalii."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Parafia rzymskokatolicka Niemenczyn, akt ślubu nr 23/1827. FamilySearch",
+          "url": "https://www.familysearch.org/e359d6c3-c4bd-4d00-bf67-057200e15dbe"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "lista_dzieci": [
+    {
+     "imie": "Rozalia",
+     "strona": "jozef-i-rozalia",
+     "opis": "ślub 21 lub 22 października 1827, Niemenczyn"
     }
    ]
   }
